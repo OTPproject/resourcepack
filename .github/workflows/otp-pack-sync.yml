@@ -1,0 +1,50 @@
+name: OTP Resource Pack — build draft ZIP
+
+on:
+  push:
+    branches:
+      - editor/draft
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: otp-pack-draft-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout draft sources
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Check that the complete pack is available
+        id: source
+        run: |
+          if [ -f pack.mcmeta ] && [ -d assets ]; then
+            echo 'ready=true' >> "$GITHUB_OUTPUT"
+          else
+            echo 'ready=false' >> "$GITHUB_OUTPUT"
+            echo 'Missing pack.mcmeta or assets/. Import the current resource pack before building.' >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Fetch current published version
+        if: steps.source.outputs.ready == 'true'
+        run: git fetch origin main
+      - name: Build reproducible ZIP and synchronized manifest
+        if: steps.source.outputs.ready == 'true'
+        run: python3 .github/scripts/build_otp_pack.py
+      - name: Commit the finished draft build
+        if: steps.source.outputs.ready == 'true'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- Over_The_Pages.zip version.json .otp-editor/build.json
+          if git diff --cached --quiet; then
+            echo 'No build changes to commit.'
+          else
+            git commit -m 'build: regenerate OTP pack ZIP and manifest'
+            git push origin HEAD:editor/draft
+          fi
