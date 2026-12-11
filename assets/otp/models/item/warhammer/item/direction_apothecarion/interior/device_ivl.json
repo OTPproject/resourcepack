@@ -1,0 +1,70 @@
+{
+	"format_version": "1.9.0",
+	"credit": "Made with Blockbench",
+	"texture_size": [32, 32],
+	"textures": {
+		"0": "otp:item/warhammer/item/direction_apothecarion/interior/device_ivl/device_ivl",
+		"1": "otp:item/warhammer/item/direction_apothecarion/interior/device_ivl/device_ivl_anim",
+		"particle": "otp:item/warhammer/item/direction_apothecarion/interior/device_ivl/device_ivl"
+	},
+	"elements": [
+		{
+			"from": [1, 0, 8],
+			"to": [15, 7, 16],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 3.5, 8]},
+			"faces": {
+				"north": {"uv": [0, 11.5, 7, 15], "texture": "#0"},
+				"east": {"uv": [7, 0, 11, 3.5], "texture": "#0"},
+				"south": {"uv": [0, 8, 7, 11.5], "texture": "#0"},
+				"west": {"uv": [11, 0, 7, 3.5], "texture": "#0"},
+				"up": {"uv": [7, 4, 0, 0], "texture": "#0"},
+				"down": {"uv": [7, 4, 0, 8], "texture": "#0"}
+			}
+		},
+		{
+			"name": "ems",
+			"from": [2, 1, 8],
+			"to": [14, 6, 8],
+			"light_emission": 15,
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 3.5, 8]},
+			"faces": {
+				"north": {"uv": [1, 1, 13, 6], "texture": "#1"},
+				"east": {"uv": [7, 0, 11, 3.5], "texture": "#0"},
+				"south": {"uv": [0, 8, 7, 11.5], "texture": "#0"},
+				"west": {"uv": [11, 0, 7, 3.5], "texture": "#0"},
+				"up": {"uv": [7, 4, 0, 0], "texture": "#0"},
+				"down": {"uv": [7, 4, 0, 8], "texture": "#0"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [75, 45, 0],
+			"translation": [0, 3, 0],
+			"scale": [0.375, 0.375, 0.375]
+		},
+		"firstperson_righthand": {
+			"rotation": [0, 135, 0],
+			"translation": [0, 3.75, 1],
+			"scale": [0.4, 0.4, 0.4]
+		},
+		"ground": {
+			"translation": [0, 3, -1],
+			"scale": [0.25, 0.25, 0.25]
+		},
+		"gui": {
+			"rotation": [30, -135, 0],
+			"translation": [1.75, 0, 0],
+			"scale": [0.625, 0.625, 0.625]
+		},
+		"head": {
+			"translation": [0, 6.5, -8],
+			"scale": [1.6, 1.6, 1.6]
+		},
+		"fixed": {
+			"rotation": [90, 0, -180],
+			"translation": [0, 0, -14.125],
+			"scale": [2.0125, 2.0125, 2.0125]
+		}
+	}
+}
