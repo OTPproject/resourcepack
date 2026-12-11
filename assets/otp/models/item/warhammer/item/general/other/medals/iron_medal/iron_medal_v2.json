@@ -1,0 +1,77 @@
+{
+	"format_version": "1.9.0",
+	"credit": "Made with Blockbench",
+	"texture_size": [32, 32],
+	"textures": {
+		"particle": "otp:item/warhammer/item/general/other/medals/iron_medal"
+	},
+	"elements": [
+		{
+			"from": [0, 0.25, -1],
+			"to": [16, 0.25, 15],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7, 0.25, 10]},
+			"faces": {
+				"up": {"uv": [0, 8, 8, 0], "texture": "#particle"},
+				"down": {"uv": [0, 0, 8, 8], "texture": "#particle"}
+			}
+		},
+		{
+			"name": "2d",
+			"from": [-0.25, 0, 6.75],
+			"to": [16.25, 0.5, 14.25],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7, 0.25, 9]},
+			"faces": {
+				"up": {"uv": [8, 16, 16, 12.5], "texture": "#particle"},
+				"down": {"uv": [0, 8, 8, 16], "texture": "#particle"}
+			}
+		},
+		{
+			"name": "2d",
+			"from": [-0.25, 0, -1.25],
+			"to": [16.25, 0.5, 6.25],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7, 0.25, 1]},
+			"faces": {
+				"up": {"uv": [0, 16, 8, 12.5], "texture": "#particle"},
+				"down": {"uv": [0, 8, 8, 16], "texture": "#particle"}
+			}
+		},
+		{
+			"name": "color",
+			"from": [0, 0.25, 7],
+			"to": [16, 0.25, 16],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7, 0.25, 5]},
+			"faces": {
+				"up": {"uv": [8, 12.5, 16, 8], "texture": "#particle", "tintindex": 0},
+				"down": {"uv": [8, 0, 16, 8], "texture": "#particle", "tintindex": 0}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [-22.5, 0, 0],
+			"translation": [0, 5.75, -7.5]
+		},
+		"firstperson_righthand": {
+			"rotation": [90, 157.5, -63],
+			"translation": [-0.25, 4, 1.75],
+			"scale": [0.4, 0.4, 0.4]
+		},
+		"ground": {
+			"translation": [0, 4.5, 0]
+		},
+		"gui": {
+			"rotation": [90, -157.5, 30],
+			"translation": [3.5, 1.5, 0]
+		},
+		"head": {
+			"rotation": [-90, 0, 0],
+			"translation": [0, -5, -20.25],
+			"scale": [1.6, 1.6, 1.6]
+		},
+		"fixed": {
+			"rotation": [90, -180, -180],
+			"translation": [0, 0, -14.125],
+			"scale": [2.0125, 2.0125, 2.0125]
+		}
+	}
+}
