@@ -1,0 +1,82 @@
+{
+	"format_version": "1.21.6",
+	"credit": "Made with Blockbench",
+	"texture_size": [128, 128],
+	"textures": {
+		"0": "otp:item/warhammer/item/general/cogitator/table_cogitator/metal_table",
+		"particle": "otp:item/warhammer/item/general/cogitator/table_cogitator/metal_table"
+	},
+	"elements": [
+		{
+			"from": [-16, 0, 4],
+			"to": [32, 11, 16],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 14]},
+			"faces": {
+				"north": {"uv": [6, 0, 12, 1.375], "texture": "#0"},
+				"east": {"uv": [1.5, 6.25, 0, 7.625], "texture": "#0"},
+				"south": {"uv": [6, 1.375, 12, 2.75], "texture": "#0"},
+				"west": {"uv": [0, 6.25, 1.5, 7.625], "texture": "#0"},
+				"down": {"uv": [6, 4.75, 0, 6.25], "texture": "#0"}
+			}
+		},
+		{
+			"from": [-16, 11, -3],
+			"to": [32, 16, 16],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 12, 14]},
+			"faces": {
+				"north": {"uv": [6, 4.25, 12, 4.875], "texture": "#0"},
+				"east": {"uv": [3.875, 6.25, 1.5, 6.875], "texture": "#0"},
+				"south": {"uv": [6, 4.875, 12, 5.5], "texture": "#0"},
+				"west": {"uv": [1.5, 6.25, 3.875, 6.875], "texture": "#0"},
+				"up": {"uv": [6, 2.375, 0, 0], "texture": "#0"},
+				"down": {"uv": [6, 2.375, 0, 4.75], "texture": "#0"}
+			}
+		},
+		{
+			"from": [-16, 16, 12],
+			"to": [32, 22, 16],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 16, 14]},
+			"faces": {
+				"north": {"uv": [6, 2.75, 12, 3.5], "texture": "#0"},
+				"east": {"uv": [4.375, 6.25, 3.875, 7], "texture": "#0"},
+				"south": {"uv": [6, 3.5, 12, 4.25], "texture": "#0"},
+				"west": {"uv": [3.875, 6.25, 4.375, 7], "texture": "#0"},
+				"up": {"uv": [12, 6, 6, 5.5], "texture": "#0"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [75, 45, 0],
+			"translation": [-0.75, 1.75, 0.5],
+			"scale": [0.16, 0.16, 0.16]
+		},
+		"firstperson_righthand": {
+			"rotation": [0, 135, 0],
+			"scale": [0.2, 0.2, 0.2]
+		},
+		"ground": {
+			"translation": [0, 3, 0],
+			"scale": [0.25, 0.25, 0.25]
+		},
+		"gui": {
+			"rotation": [30, -135, 0],
+			"translation": [-0.25, -1, 0],
+			"scale": [0.3, 0.3, 0.3]
+		},
+		"fixed": {
+			"rotation": [90, 0, -180],
+			"translation": [0, 0, -14.125],
+			"scale": [2.0125, 2.0125, 2.0125]
+		}
+	},
+	"groups": [
+		{
+			"name": "bone",
+			"origin": [0, 0, 0],
+			"scope": 0,
+			"color": 0,
+			"children": [0, 1, 2]
+		}
+	]
+}

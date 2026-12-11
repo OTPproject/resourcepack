@@ -1,0 +1,104 @@
+{
+	"format_version": "1.9.0",
+	"credit": "Made with Blockbench",
+	"ambientocclusion": false,
+	"texture_size": [64, 64],
+	"textures": {
+		"0": "otp:item/warhammer/item/general/cogitator/modular_cogitator/lever/cogitator_lever",
+		"1": "otp:item/warhammer/item/general/cogitator/modular_cogitator/lever/cogitator_lever_anim",
+		"particle": "otp:item/warhammer/item/general/cogitator/modular_cogitator/lever/cogitator_lever"
+	},
+	"elements": [
+		{
+			"from": [0, 0, 12],
+			"to": [32, 16, 16],
+			"faces": {
+				"north": {"uv": [0, 0, 16, 8], "texture": "#1"},
+				"east": {"uv": [0, 9, 1, 13], "texture": "#0"},
+				"south": {"uv": [0, 4, 8, 8], "texture": "#0"},
+				"west": {"uv": [1, 9, 2, 13], "texture": "#0"},
+				"up": {"uv": [8, 9, 0, 8], "texture": "#0"},
+				"down": {"uv": [16, 0, 8, 1], "texture": "#0"}
+			}
+		},
+		{
+			"name": "ems",
+			"from": [12, 4, 12],
+			"to": [32, 15, 12],
+			"light_emission": 15,
+			"faces": {
+				"north": {"uv": [0, 10.5, 10, 16], "texture": "#1"}
+			}
+		},
+		{
+			"from": [16, -4, 8],
+			"to": [28, 3, 16],
+			"faces": {
+				"north": {"uv": [8, 5, 11, 6.75], "texture": "#0"},
+				"east": {"uv": [4, 9, 6, 10.75], "texture": "#0"},
+				"south": {"uv": [8, 6.75, 11, 8.5], "texture": "#0"},
+				"west": {"uv": [6, 9, 8, 10.75], "texture": "#0"},
+				"up": {"uv": [11, 3, 8, 1], "texture": "#0"},
+				"down": {"uv": [11, 3, 8, 5], "texture": "#0"}
+			}
+		},
+		{
+			"from": [12, 0, 8],
+			"to": [32, 16, 12],
+			"rotation": {"angle": 0, "axis": "y", "origin": [22, 8, 10]},
+			"faces": {
+				"east": {"uv": [2, 9, 3, 13], "texture": "#0"},
+				"west": {"uv": [3, 9, 4, 13], "texture": "#0"},
+				"up": {"uv": [13, 9.5, 8, 8.5], "texture": "#0"}
+			}
+		},
+		{
+			"from": [32, 16, 12],
+			"to": [12, 0, 8],
+			"rotation": {"angle": 0, "axis": "y", "origin": [-6, 8, 6]},
+			"faces": {
+				"east": {"uv": [3, 13, 4, 9], "texture": "#0"},
+				"west": {"uv": [2, 13, 3, 9], "texture": "#0"},
+				"down": {"uv": [8, 9.5, 13, 8.5], "texture": "#0"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [75, 45, 0],
+			"translation": [-4, 0.5, 0],
+			"scale": [0.375, 0.375, 0.375]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [75, 45, 0],
+			"translation": [0, 4.5, 0],
+			"scale": [0.375, 0.375, 0.375]
+		},
+		"firstperson_righthand": {
+			"rotation": [0, 135, 0],
+			"translation": [4.5, 0, -1],
+			"scale": [0.25, 0.25, 0.25]
+		},
+		"firstperson_lefthand": {
+			"rotation": [0, 135, 0],
+			"translation": [1.5, 0, -3.75],
+			"scale": [0.25, 0.25, 0.25]
+		},
+		"ground": {
+			"translation": [-2, 3, -1.5],
+			"scale": [0.25, 0.25, 0.25]
+		},
+		"gui": {
+			"rotation": [30, -135, 0],
+			"translation": [5, 1.25, 0],
+			"scale": [0.5, 0.5, 0.5]
+		},
+		"head": {
+			"translation": [-8, 0, 0]
+		},
+		"fixed": {
+			"translation": [-32, 0, -14],
+			"scale": [2, 2, 2]
+		}
+	}
+}
