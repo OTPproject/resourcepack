@@ -1,0 +1,60 @@
+{
+	"format_version": "1.9.0",
+	"credit": "Made with Blockbench",
+	"texture_size": [32, 32],
+	"textures": {
+		"2": "otp:item/warhammer/item/legion_6_space_wolfs/artefact/ice_cristal",
+		"particle": "otp:item/warhammer/item/legion_6_space_wolfs/artefact/ice_cristal"
+	},
+	"elements": [
+		{
+			"from": [6, 0, 5],
+			"to": [9, 2, 11],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 3, 9]},
+			"faces": {
+				"north": {"uv": [4.5, 3, 3, 4], "texture": "#2"},
+				"east": {"uv": [7.5, 3, 4.5, 4], "texture": "#2"},
+				"south": {"uv": [9, 3, 7.5, 4], "texture": "#2"},
+				"west": {"uv": [3, 3, 0, 4], "texture": "#2"},
+				"up": {"uv": [3, 3, 4.5, 0], "texture": "#2"},
+				"down": {"uv": [3, 0, 4.5, 3], "texture": "#2"}
+			}
+		},
+		{
+			"from": [6, 1, 11],
+			"to": [9, 1, 16],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 3, 9]},
+			"faces": {
+				"up": {"uv": [0, 3, 1.5, 0.5], "texture": "#2"},
+				"down": {"uv": [0, 0.5, 1.5, 3], "texture": "#2"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [-71.5, 0, 89],
+			"translation": [-7.75, 0.25, 1]
+		},
+		"firstperson_righthand": {
+			"rotation": [-81.77, -22.98, -71.06],
+			"translation": [7.25, 5.5, 1]
+		},
+		"ground": {
+			"translation": [0, 5.25, 0]
+		},
+		"gui": {
+			"rotation": [30, -135, 0],
+			"translation": [0, 3.5, 0],
+			"scale": [0.8, 0.8, 0.8]
+		},
+		"head": {
+			"translation": [0, 7.3, 0.0395],
+			"scale": [1.81, 1.81, 1.81]
+		},
+		"fixed": {
+			"rotation": [-90, 0, 0],
+			"translation": [0, -0.25, -14],
+			"scale": [2, 2, 2]
+		}
+	}
+}
