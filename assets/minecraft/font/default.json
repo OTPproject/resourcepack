@@ -1,0 +1,304 @@
+{
+  "providers": [
+    {
+      "type": "space",
+      "advances": {
+        "": -35
+      }
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/gui/packing_frame.png",
+      "ascent": 30,
+      "height": 34,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/gui/logo_architecture.png",
+      "height": 32,
+      "ascent": 19,
+      "chars": [
+        "΋"
+      ]
+    },
+    {
+      "type": "space",
+      "advances": {
+        "": -48
+      }
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/gui/gui_chest_imp.png",
+      "ascent": 86,
+      "height": 256,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/gui/gui_slot_1.png",
+      "ascent": 86,
+      "height": 256,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/hud/hud_noticed.png",
+      "ascent": 90,
+      "height": 256,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/hud/hud_color.png",
+      "ascent": 90,
+      "height": 256,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/icons/icon_mechanicum.png",
+      "ascent": 7,
+      "height": 16,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/icons/icon_legion_1.png",
+      "ascent": 7,
+      "height": 16,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/icons/icon_legion_2.png",
+      "ascent": 7,
+      "height": 16,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/icons/icon_legion_3.png",
+      "ascent": 7,
+      "height": 16,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/icons/icon_legion_4.png",
+      "ascent": 7,
+      "height": 16,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/icons/icon_legion_5.png",
+      "ascent": 7,
+      "height": 16,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/icons/icon_legion_6.png",
+      "ascent": 7,
+      "height": 16,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/icons/icon_legion_7.png",
+      "ascent": 7,
+      "height": 16,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/icons/icon_legion_8.png",
+      "ascent": 7,
+      "height": 16,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/icons/icon_legion_9.png",
+      "ascent": 7,
+      "height": 16,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/icons/icon_legion_10.png",
+      "ascent": 7,
+      "height": 16,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/icons/icon_legion_11.png",
+      "ascent": 7,
+      "height": 16,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/icons/icon_legion_12.png",
+      "ascent": 7,
+      "height": 16,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/icons/icon_legion_13.png",
+      "ascent": 7,
+      "height": 16,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/icons/icon_legion_14.png",
+      "ascent": 7,
+      "height": 16,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/icons/icon_legion_15.png",
+      "ascent": 7,
+      "height": 16,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/icons/icon_legion_16.png",
+      "ascent": 7,
+      "height": 16,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/icons/icon_legion_17.png",
+      "ascent": 7,
+      "height": 16,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/icons/icon_legion_18.png",
+      "ascent": 7,
+      "height": 16,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/icons/icon_legion_19.png",
+      "ascent": 7,
+      "height": 16,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/icons/icon_legion_20.png",
+      "ascent": 7,
+      "height": 16,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/icons/icon_inkvizition.png",
+      "ascent": 7,
+      "height": 16,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/icons/icon_apotecharion.png",
+      "ascent": 7,
+      "height": 16,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/icons/icon_militarum.png",
+      "ascent": 7,
+      "height": 16,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/icons/framing/text_akvilla.png",
+      "ascent": 18,
+      "height": 64,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/icons/other_icons/icon_credit.png",
+      "ascent": 7,
+      "height": 16,
+      "chars": [
+        ""
+      ]
+    }
+  ]
+}

@@ -1,0 +1,358 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:component",
+    "component": "minecraft:custom_model_data",
+    "cases": [
+      {
+        "when": {"floats": [400001.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/cogitator/golo_key/golo_key_inkviz",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [400002.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/cogitator/golo_key/golo_key_passport",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [400003.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/cogitator/golo_key/golo_key",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [400004.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/cogitator/golo_key/golo_key_txt",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [400005.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/cogitator/infoplanchet",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [400006.0]},
+        "model": {
+          "cases": [
+            {
+              "model": {
+                "model": "otp:item/warhammer/item/general/interior/books_hand/lex_imperialis/lex_imperialis_on",
+                "type": "minecraft:model"
+              },
+              "when": [
+                "firstperson_righthand",
+                "thirdperson_righthand"
+              ]
+            },
+            {
+              "model": {
+                "model": "otp:item/warhammer/item/general/interior/books_hand/lex_imperialis/lex_imperialis_off",
+                "type": "minecraft:model"
+              },
+              "when": [
+                "firstperson_lefthand",
+                "thirdperson_lefthand"
+              ]
+            }
+          ],
+          "fallback": {
+            "model": "otp:item/warhammer/item/general/interior/books_hand/lex_imperialis/lex_imperialis_on",
+            "type": "minecraft:model"
+          },
+          "property": "minecraft:display_context",
+          "type": "minecraft:select"
+        }
+      },
+      {
+        "when": {"floats": [400007.0]},
+        "model": {
+          "cases": [
+            {
+              "model": {
+                "model": "otp:item/warhammer/item/general/interior/books_hand/scroll/scroll",
+                "type": "minecraft:model"
+              },
+              "when": [
+                "firstperson_righthand",
+                "thirdperson_righthand"
+              ]
+            },
+            {
+              "model": {
+                "model": "otp:item/warhammer/item/general/interior/books_hand/scroll/scroll_open",
+                "type": "minecraft:model"
+              },
+              "when": [
+                "firstperson_lefthand",
+                "thirdperson_lefthand"
+              ]
+            }
+          ],
+          "fallback": {
+            "model": "otp:item/warhammer/item/general/interior/books_hand/scroll/scroll",
+            "type": "minecraft:model"
+          },
+          "property": "minecraft:display_context",
+          "type": "minecraft:select"
+        }
+      },
+      {
+        "when": {"floats": [400008.0]},
+        "model": {
+          "cases": [
+            {
+              "model": {
+                "model": "otp:item/warhammer/item/general/interior/books_hand/book_on",
+                "type": "minecraft:model",
+                "tints": [
+                 {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                 }
+                ]
+              },
+              "when": [
+                "firstperson_righthand",
+                "thirdperson_righthand"
+              ]
+            },
+            {
+              "model": {
+                "model": "otp:item/warhammer/item/general/interior/books_hand/book_off",
+                "type": "minecraft:model",
+                "tints": [
+                 {
+                  "type": "minecraft:dye",
+                  "default": -6265536
+                 }
+                ]
+              },
+              "when": [
+                "firstperson_lefthand",
+                "thirdperson_lefthand"
+              ]
+            }
+          ],
+          "fallback": {
+            "model": "otp:item/warhammer/item/general/interior/books_hand/book_on",
+            "type": "minecraft:model",
+            "tints": [
+              {
+                "type": "minecraft:dye",
+                  "default": -6265536
+              }
+            ]
+          },
+          "property": "minecraft:display_context",
+          "type": "minecraft:select"
+        }
+      },
+      {
+        "when": {"floats": [400009.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/interior/books_hand/paper/paper_1",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [400010.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/interior/books_hand/paper/paper_2",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [409001.0]},
+        "model": {
+          "cases": [
+            {
+              "model": {
+                "model": "otp:item/warhammer/item/legion_9_blood_angels/artefact/blood_pact/blood_pact_on",
+                "type": "minecraft:model"
+              },
+              "when": [
+                "firstperson_righthand",
+                "thirdperson_righthand"
+              ]
+            },
+            {
+              "model": {
+                "model": "otp:item/warhammer/item/legion_9_blood_angels/artefact/blood_pact/blood_pact_off",
+                "type": "minecraft:model"
+              },
+              "when": [
+                "firstperson_lefthand",
+                "thirdperson_lefthand"
+              ]
+            }
+          ],
+          "fallback": {
+            "model": "otp:item/warhammer/item/legion_9_blood_angels/artefact/blood_pact/blood_pact_on",
+            "type": "minecraft:model"
+          },
+          "property": "minecraft:display_context",
+          "type": "minecraft:select"
+        }
+      },
+      {
+        "when": {"floats": [417001.0]},
+        "model": {
+          "cases": [
+            {
+              "model": {
+                "model": "otp:item/warhammer/item/legion_17_word_bearers/artefact/lecticio/lecticio_off",
+                "type": "minecraft:model"
+              },
+              "when": [
+                "firstperson_lefthand",
+                "thirdperson_lefthand"
+              ]
+            }
+          ],
+          "fallback": {
+            "model": "otp:item/warhammer/item/legion_17_word_bearers/artefact/lecticio/lecticio_on",
+            "type": "minecraft:model"
+          },
+          "property": "minecraft:display_context",
+          "type": "minecraft:select"
+        }
+      },
+      {
+        "when": {"floats": [418001.0]},
+        "model": {
+          "cases": [
+            {
+              "model": {
+                "model": "otp:item/warhammer/item/legion_18_salamanders/artefact/vulkan_path/vulkan_path_off",
+                "type": "minecraft:model"
+              },
+              "when": [
+                "firstperson_lefthand",
+                "thirdperson_lefthand"
+              ]
+            }
+          ],
+          "fallback": {
+            "model": "otp:item/warhammer/item/legion_18_salamanders/artefact/vulkan_path/vulkan_path_on",
+            "type": "minecraft:model"
+          },
+          "property": "minecraft:display_context",
+          "type": "minecraft:select"
+        }
+      },
+      {
+        "when": {"floats": [421001.0]},
+        "model": {
+          "cases": [
+            {
+              "model": {
+                "model": "otp:item/warhammer/item/direction_mechanicus/interior/mechanicus_book/mechanicus_on",
+                "type": "minecraft:model"
+              },
+              "when": [
+                "firstperson_righthand",
+                "thirdperson_righthand"
+              ]
+            },
+            {
+              "model": {
+                "model": "otp:item/warhammer/item/direction_mechanicus/interior/mechanicus_book/mechanicus_off",
+                "type": "minecraft:model"
+              },
+              "when": [
+                "firstperson_lefthand",
+                "thirdperson_lefthand"
+              ]
+            }
+          ],
+          "fallback": {
+            "model": "otp:item/warhammer/item/direction_mechanicus/interior/mechanicus_book/mechanicus_book/mechanicus_on",
+            "type": "minecraft:model"
+          },
+          "property": "minecraft:display_context",
+          "type": "minecraft:select"
+        }
+      },
+      {
+        "when": {"floats": [422001.0]},
+        "model": {
+          "cases": [
+            {
+              "model": {
+                "model": "otp:item/warhammer/item/direction_apothecarion/interior/lexion_genetic/lex_gen_on",
+                "type": "minecraft:model"
+              },
+              "when": [
+                "firstperson_righthand",
+                "thirdperson_righthand"
+              ]
+            },
+            {
+              "model": {
+                "model": "otp:item/warhammer/item/direction_apothecarion/interior/lexion_genetic/lex_gen_off",
+                "type": "minecraft:model"
+              },
+              "when": [
+                "firstperson_lefthand",
+                "thirdperson_lefthand"
+              ]
+            }
+          ],
+          "fallback": {
+            "model": "otp:item/warhammer/item/direction_apothecarion/interior/lexion_genetic/lex_gen_on",
+            "type": "minecraft:model"
+          },
+          "property": "minecraft:display_context",
+          "type": "minecraft:select"
+        }
+      },
+      {
+        "when": {"floats": [423001.0]},
+        "model": {
+          "cases": [
+            {
+              "model": {
+                "model": "otp:item/warhammer/item/direction_militarum/interior/militarum/militarum_on",
+                "type": "minecraft:model"
+              },
+              "when": [
+                "firstperson_righthand",
+                "thirdperson_righthand"
+              ]
+            },
+            {
+              "model": {
+                "model": "otp:item/warhammer/item/direction_militarum/interior/militarum/militarum_off",
+                "type": "minecraft:model"
+              },
+              "when": [
+                "firstperson_lefthand",
+                "thirdperson_lefthand"
+              ]
+            }
+          ],
+          "fallback": {
+            "model": "otp:item/warhammer/item/direction_militarum/interior/militarum/militarum_on",
+            "type": "minecraft:model"
+          },
+          "property": "minecraft:display_context",
+          "type": "minecraft:select"
+        }
+      }
+    ],
+  "fallback": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/writable_book"
+  }
+},
+  "oversized_in_gui": true
+}
