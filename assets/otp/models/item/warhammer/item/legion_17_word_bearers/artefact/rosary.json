@@ -1,0 +1,68 @@
+{
+	"format_version": "1.21.11",
+	"credit": "Made with Blockbench",
+	"texture_size": [32, 32],
+	"textures": {
+		"0": "otp:item/warhammer/item/legion_17_word_bearers/artefact/rosary",
+		"particle": "otp:item/warhammer/item/legion_17_word_bearers/artefact/rosary"
+	},
+	"elements": [
+		{
+			"from": [8, -9, 5],
+			"to": [8, 2, 14],
+			"rotation": {"x": 0, "y": 90, "z": 0, "origin": [8, -3.5, 10]},
+			"faces": {
+				"east": {"uv": [0, 0, 4.5, 5.5], "texture": "#0"},
+				"west": {"uv": [4.5, 0, 0, 5.5], "texture": "#0"}
+			}
+		},
+		{
+			"from": [7.75, -9.25, 4.75],
+			"to": [8.25, 2.25, 14.25],
+			"rotation": {"x": 0, "y": 90, "z": 0, "origin": [8, -3.5, 10]},
+			"faces": {
+				"east": {"uv": [4.5, 0, 9, 5.5], "texture": "#0"},
+				"west": {"uv": [4.5, 0, 9, 5.5], "texture": "#0"}
+			}
+		},
+		{
+			"from": [17.25, 2.25, 5.25],
+			"to": [16.75, -9.25, -4.25],
+			"rotation": {"x": 0, "y": 90, "z": 0, "origin": [17, -14.5, 10]},
+			"faces": {
+				"east": {"uv": [4.5, 5.5, 9, 0], "texture": "#0"},
+				"west": {"uv": [4.5, 5.5, 9, 0], "texture": "#0"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [67.75, 0, 0],
+			"translation": [0.5, 3.25, 6.25]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [0, -90, 0],
+			"translation": [2, 7, -1.25]
+		},
+		"firstperson_righthand": {
+			"rotation": [6, 11, 0],
+			"translation": [0, 8.75, 0]
+		},
+		"firstperson_lefthand": {
+			"rotation": [0, -89, 0],
+			"translation": [2, 9.5, 2.75]
+		},
+		"ground": {
+			"rotation": [-90, 0, -90],
+			"translation": [10.75, -4.25, 0]
+		},
+		"gui": {
+			"rotation": [13, 10, -41],
+			"translation": [5.75, 6.75, 0]
+		},
+		"fixed": {
+			"translation": [1, 18.75, -4.25],
+			"scale": [2, 2, 2]
+		}
+	}
+}
