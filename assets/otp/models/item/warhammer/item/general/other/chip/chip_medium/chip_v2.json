@@ -1,0 +1,71 @@
+{
+	"format_version": "1.9.0",
+	"credit": "Made with Blockbench",
+	"textures": {
+		"1": "otp:item/warhammer/item/general/other/chip/chip_v2_medium"
+	},
+	"elements": [
+		{
+			"from": [4, 0, 4],
+			"to": [12, 2, 12],
+			"rotation": {"angle": 0, "axis": "y", "origin": [4, 0, 4]},
+			"faces": {
+				"east": {"uv": [8, 14, 16, 16], "texture": "#1"},
+				"west": {"uv": [0, 14, 8, 16], "texture": "#1"},
+				"up": {"uv": [0, 0, 8, 8], "texture": "#1"}
+			}
+		},
+		{
+			"from": [12, 2, 12],
+			"to": [4, 0, 4],
+			"rotation": {"angle": 0, "axis": "y", "origin": [4, 0, 4]},
+			"faces": {
+				"east": {"uv": [0, 16, 8, 14], "texture": "#1"},
+				"west": {"uv": [8, 16, 16, 14], "texture": "#1"},
+				"down": {"uv": [8, 0, 0, 8], "texture": "#1"}
+			}
+		},
+		{
+			"from": [5, 0, 4],
+			"to": [11, 3, 12],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7, 0, 7]},
+			"faces": {
+				"north": {"uv": [0, 11, 6, 14], "texture": "#1"},
+				"east": {"uv": [8, 8, 16, 11], "texture": "#1"},
+				"south": {"uv": [6, 11, 12, 14], "texture": "#1"},
+				"west": {"uv": [0, 8, 8, 11], "texture": "#1"},
+				"up": {"uv": [1, 0, 7, 8], "texture": "#1"},
+				"down": {"uv": [8, 0, 14, 8], "texture": "#1"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [75, -30, 0],
+			"translation": [-0.75, 4.5, 7.5]
+		},
+		"firstperson_righthand": {
+			"rotation": [30, -48, 34],
+			"translation": [1, 5.75, -0.25],
+			"scale": [0.6, 0.6, 0.6]
+		},
+		"ground": {
+			"translation": [-0.25, 5, -0.75]
+		},
+		"gui": {
+			"rotation": [48, -22, 11.25],
+			"translation": [-2, 6.75, 0],
+			"scale": [1.46, 1.46, 1.46]
+		},
+		"head": {
+			"rotation": [0, -180, 0],
+			"translation": [0, 19.25, 0],
+			"scale": [1.6, 1.6, 1.6]
+		},
+		"fixed": {
+			"rotation": [90, 0, -180],
+			"translation": [0, 0, -14.125],
+			"scale": [2.0125, 2.0125, 2.0125]
+		}
+	}
+}
