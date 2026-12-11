@@ -3,6 +3,7 @@
 
 GitHub Actions runs this on editor/draft. It never writes to main directly.
 """
+import argparse
 import datetime
 import hashlib
 import io
@@ -44,28 +45,57 @@ def source_paths():
     return sorted(files, key=lambda p: p.relative_to(ROOT).as_posix())
 
 
+def validate_sources():
+    if not (ROOT / "pack.mcmeta").is_file() or not (ROOT / "assets").is_dir():
+        raise ValueError("Нужны pack.mcmeta и папка assets/ в корне editor/draft")
+    files = source_paths()
+    if not any(path.relative_to(ROOT).as_posix().startswith("assets/") for path in files):
+        raise ValueError("В assets/ нет файлов для сборки")
+    names = set()
+    for path in files:
+        relative = path.relative_to(ROOT).as_posix()
+        folded = relative.casefold()
+        if folded in names:
+            raise ValueError(f"Конфликт имён файлов без учёта регистра: {relative}")
+        names.add(folded)
+        if path.name == "pack.mcmeta" or path.suffix.lower() == ".json" or path.name.endswith(".mcmeta"):
+            try:
+                content = load_json(path)
+            except (UnicodeError, json.JSONDecodeError) as error:
+                raise ValueError(f"Некорректный JSON: {relative}: {error}") from error
+            if relative == "pack.mcmeta" and (not isinstance(content, dict) or not isinstance(content.get("pack"), dict)):
+                raise ValueError("pack.mcmeta должен содержать объект pack")
+    if (ROOT / "pack.png").is_file():
+        with (ROOT / "pack.png").open("rb") as icon:
+            if icon.read(8) != b"\x89PNG\r\n\x1a\n":
+                raise ValueError("pack.png не является PNG")
+    return files
+
+
+def version_tuple(version):
+    if not isinstance(version, str) or not re.fullmatch(r"\d+\.\d+\.\d+", version):
+        raise ValueError(f"Версия должна иметь формат X.Y.Z: {version}")
+    return tuple(map(int, version.split(".")))
+
+
 def base_version():
     try:
         main_manifest = json.loads(git("show", "origin/main:version.json"))
     except (subprocess.CalledProcessError, json.JSONDecodeError) as error:
         raise ValueError("В main отсутствует корректный version.json") from error
-    version = str(main_manifest.get("version", ""))
-    match = re.fullmatch(r"(\d+)\.(\d+)\.(\d+)", version)
-    if not match:
-        raise ValueError(f"Некорректная версия в main: {version}")
-    return main_manifest, f"{match.group(1)}.{match.group(2)}.{int(match.group(3)) + 1}"
+    draft_manifest = load_json(ROOT / "version.json")
+    current = main_manifest.get("version")
+    target = draft_manifest.get("version")
+    if version_tuple(target) <= version_tuple(current):
+        raise ValueError(f"Повышение версии обязательно вручную: draft={target}, main={current}")
+    subject = git("log", "-1", "--format=%s")
+    if subject != f"release: build {target}":
+        raise ValueError("Сборка разрешена только после явной команды владельца: release: build X.Y.Z")
+    return main_manifest, target
 
 
 def build():
-    pack_meta = ROOT / "pack.mcmeta"
-    if not pack_meta.is_file() or not (ROOT / "assets").is_dir():
-        raise ValueError("Нужны pack.mcmeta и папка assets/ в корне editor/draft")
-    mcmeta = load_json(pack_meta)
-    if not isinstance(mcmeta, dict) or not isinstance(mcmeta.get("pack"), dict):
-        raise ValueError("pack.mcmeta должен содержать объект pack")
-    files = source_paths()
-    if not any(path.relative_to(ROOT).as_posix().startswith("assets/") for path in files):
-        raise ValueError("В assets/ нет файлов для сборки")
+    files = validate_sources()
     main_manifest, version = base_version()
     draft_manifest = load_json(ROOT / "version.json") if (ROOT / "version.json").exists() else main_manifest
     if not isinstance(draft_manifest, dict):
@@ -121,8 +151,17 @@ def build():
 
 
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description="Check draft resources or build an explicitly requested release")
+    group = parser.add_mutually_exclusive_group(required=True)
+    group.add_argument("--check", action="store_true", help="Validate sources without creating ZIP or changing version")
+    group.add_argument("--build", action="store_true", help="Build ZIP only for release: build X.Y.Z commit")
+    options = parser.parse_args()
     try:
-        build()
-    except (ValueError, OSError, subprocess.CalledProcessError) as exc:
+        if options.check:
+            files = validate_sources()
+            print(f"Validated {len(files)} source files; ZIP and version.json untouched")
+        else:
+            build()
+    except (ValueError, UnicodeError, OSError, json.JSONDecodeError, subprocess.CalledProcessError) as exc:
         print(f"ERROR: {exc}", file=sys.stderr)
         sys.exit(1)
