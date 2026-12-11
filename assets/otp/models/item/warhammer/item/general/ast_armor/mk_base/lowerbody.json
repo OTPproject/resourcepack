@@ -1,0 +1,65 @@
+{
+	"format_version": "1.9.0",
+	"credit": "Made with Blockbench",
+	"texture_size": [32, 32],
+	"textures": {
+		"0": "otp:item/warhammer/item/general/ast_armor/mk_base/lowerbody",
+		"particle": "otp:item/warhammer/item/general/ast_armor/mk_base/lowerbody"
+	},
+	"elements": [
+		{
+			"from": [3, 0, 6],
+			"to": [13, 6, 11],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, -22.32, 8.5]},
+			"faces": {
+				"north": {"uv": [2.5, 2.5, 7.5, 5.5], "texture": "#0", "tintindex": 0},
+				"east": {"uv": [0, 2.5, 2.5, 5.5], "texture": "#0", "tintindex": 0},
+				"south": {"uv": [10, 2.5, 15, 5.5], "texture": "#0", "tintindex": 0},
+				"west": {"uv": [7.5, 2.5, 10, 5.5], "texture": "#0", "tintindex": 0},
+				"up": {"uv": [7.5, 2.5, 2.5, 0], "texture": "#0", "tintindex": 0},
+				"down": {"uv": [12.5, 0, 7.5, 2.5], "texture": "#0", "tintindex": 0}
+			}
+		},
+		{
+			"from": [3, 0, 6],
+			"to": [13, 6, 11],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, -22.32, 8.5]},
+			"faces": {
+				"north": {"uv": [2.5, 8, 7.5, 11], "texture": "#0"},
+				"east": {"uv": [0, 8, 2.5, 11], "texture": "#0"},
+				"south": {"uv": [10, 8, 15, 11], "texture": "#0"},
+				"west": {"uv": [7.5, 8, 10, 11], "texture": "#0"},
+				"up": {"uv": [7.5, 8, 2.5, 5.5], "texture": "#0"},
+				"down": {"uv": [12.5, 5.5, 7.5, 8], "texture": "#0"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [75, 22.5, 0],
+			"translation": [-2, 3, 5.25]
+		},
+		"firstperson_righthand": {
+			"rotation": [0, 11.25, 0],
+			"translation": [-2, 3.75, 0],
+			"scale": [0.75, 0.75, 0.75]
+		},
+		"ground": {
+			"translation": [0, 3, 0],
+			"scale": [0.25, 0.25, 0.25]
+		},
+		"gui": {
+			"rotation": [30, -135, 0],
+			"translation": [0.5, 4.5, 0],
+			"scale": [1.22, 1.22, 1.22]
+		},
+		"head": {
+			"rotation": [-90, 0, 0],
+			"translation": [0, -6.5, -11.25],
+			"scale": [1.6, 1.6, 1.6]
+		},
+		"fixed": {
+			"scale": [0.5, 0.5, 0.5]
+		}
+	}
+}
