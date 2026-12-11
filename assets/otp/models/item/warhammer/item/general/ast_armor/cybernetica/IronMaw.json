@@ -1,0 +1,75 @@
+{
+	"format_version": "1.9.0",
+	"credit": "Made with Blockbench",
+	"texture_size": [32, 32],
+	"textures": {
+		"0": "otp:item/warhammer/item/general/ast_armor/cybernetica/IronMaw",
+		"particle": "otp:item/warhammer/item/general/ast_armor/cybernetica/IronMaw"
+	},
+	"elements": [
+		{
+			"from": [4, 0, 6],
+			"to": [12, 3, 10],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 4, 7.5]},
+			"faces": {
+				"north": {"uv": [10, 3, 14, 4.5], "texture": "#0"},
+				"east": {"uv": [8, 4.5, 10, 6], "texture": "#0"},
+				"south": {"uv": [12, 5, 16, 6.5], "texture": "#0"},
+				"west": {"uv": [14, 1.5, 16, 3], "texture": "#0"},
+				"up": {"uv": [14, 2, 10, 0], "texture": "#0"},
+				"down": {"uv": [10, 2.5, 6, 4.5], "texture": "#0"}
+			}
+		},
+		{
+			"name": "inner",
+			"from": [12, 3, 10],
+			"to": [4, 0, 6],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, -4, 4.5]},
+			"faces": {
+				"north": {"uv": [12, 6.5, 16, 5], "texture": "#0"},
+				"east": {"uv": [14, 3, 16, 1.5], "texture": "#0"},
+				"south": {"uv": [10, 4.5, 14, 3], "texture": "#0"},
+				"west": {"uv": [8, 6, 10, 4.5], "texture": "#0"},
+				"up": {"uv": [6, 2.5, 10, 4.5], "texture": "#0"},
+				"down": {"uv": [10, 2, 14, 0], "texture": "#0"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [75, -30, 0],
+			"translation": [-1.75, 3, 8]
+		},
+		"firstperson_righthand": {
+			"rotation": [-124.08, 77.56, 119.85],
+			"translation": [1, 9.5, -1.75]
+		},
+		"ground": {
+			"translation": [-0.25, 5, -0.75]
+		},
+		"gui": {
+			"rotation": [-147.5, 55.46, 170.82],
+			"translation": [0, 5.25, 0],
+			"scale": [1.2, 1.2, 1.2]
+		},
+		"head": {
+			"rotation": [0, -180, 0],
+			"translation": [0, 19.25, 0],
+			"scale": [1.6, 1.6, 1.6]
+		},
+		"fixed": {
+			"rotation": [90, 0, -180],
+			"translation": [0, 0.5, -14.125],
+			"scale": [2.0125, 2.0125, 2.0125]
+		}
+	},
+	"groups": [
+		{
+			"name": "group",
+			"origin": [6, -1, 1],
+			"scope": 0,
+			"color": 0,
+			"children": [0, 1]
+		}
+	]
+}
