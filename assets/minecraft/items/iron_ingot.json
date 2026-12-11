@@ -1,0 +1,3322 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:component",
+    "component": "minecraft:custom_model_data",
+    "cases": [
+      {
+        "when": {"floats": [400001.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/other/vox_transmit",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [400002.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/other/auspec",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [400003.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/other/ability/ability_1",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [400004.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/other/ability/ability_2",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [400005.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/other/ability/ability_3",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [400006.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/other/ability/ability_4",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [400007.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/other/hook",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [400008.0]},
+        "model": {
+        "type": "minecraft:model",
+          "model": "otp:item/warhammer/item/general/other/aquilla_hand/aquilla"
+        }
+      },
+      {
+        "when": {"floats": [400009.0]},
+        "model": {
+        "type": "minecraft:model",
+          "model": "otp:item/warhammer/item/general/other/aquilla_hand/aquilla_cracked"
+        }
+      },
+      {
+        "when": {"floats": [400010.0]},
+        "model": {
+        "type": "minecraft:model",
+          "model": "otp:item/warhammer/item/general/other/electric_heater"
+        }
+      },
+      {
+        "when": {"floats": [401001.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/legion_1_dark_angels/emblema/dark_angels_banner",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [401002.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/legion_1_dark_angels/emblema/dark_angels_banner_wall",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [403001.0]},
+        "model": {
+        "type": "minecraft:model",
+          "model": "otp:item/warhammer/item/legion_3_childs_emperor/artefact/fulgrim_statue"
+        }
+      },
+      {
+        "when": {"floats": [403002.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/legion_3_childs_emperor/emblema/emperors_children_banner",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [403003.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/legion_3_childs_emperor/emblema/emperors_children_banner_wall",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [404001.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/legion_4_iron_warriors/emblema/iron_warriors_banner_wall",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [404002.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/legion_4_iron_warriors/emblema/iron_warriors_banner",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [406001.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/legion_6_space_wolfs/artefact/bottles/bunch_of_mases",
+          "type": "minecraft:model"
+         }
+      },
+      {
+        "when": {"floats": [406002.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/legion_6_space_wolfs/artefact/bottles/bottle_of_mase_1",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [406003.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/legion_6_space_wolfs/artefact/bottles/bottle_of_mase_2",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [406004.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/legion_6_space_wolfs/artefact/bottles/bottle_of_mase_3",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [406005.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/legion_6_space_wolfs/artefact/bottles/bottle_of_mase_4",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [406006.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/legion_6_space_wolfs/artefact/bottles/bottle_of_mase_5",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [406007.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/legion_6_space_wolfs/artefact/bottles/bottle_of_mase_6",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [406008.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/legion_6_space_wolfs/artefact/runes/runic_stone_1",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [406009.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/legion_6_space_wolfs/artefact/runes/runic_stone_2",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [406010.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/legion_6_space_wolfs/artefact/runes/runic_stone_3",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [406011.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/legion_6_space_wolfs/artefact/runes/runic_stone_4",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [406012.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/legion_6_space_wolfs/artefact/runes/runic_stone_5",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [406013.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/legion_6_space_wolfs/artefact/runes/runic_stone_6",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [406014.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/legion_6_space_wolfs/artefact/runes/runic_stone_7",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [406015.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/legion_6_space_wolfs/artefact/runes/runic_stone_8",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [406016.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/legion_6_space_wolfs/artefact/runes/runic_stone_9",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [406017.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/legion_6_space_wolfs/artefact/runes/runic_stone_10",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [406018.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/legion_6_space_wolfs/artefact/runes/runic_stone_11",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [406019.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/legion_6_space_wolfs/artefact/runes/runic_stone_12",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [406020.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/legion_6_space_wolfs/artefact/fang",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [406021.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/legion_6_space_wolfs/interior/beer_barrel",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [406022.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/legion_6_space_wolfs/interior/statue/wolf_head",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [406023.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/legion_6_space_wolfs/interior/statue/wolf_head_cog",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [406024.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/legion_6_space_wolfs/interior/statue/wolf",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [406025.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/legion_6_space_wolfs/interior/statue/wolf_winged",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [406026.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/legion_6_space_wolfs/interior/goreliev/goreliev_wall_1",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [406027.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/legion_6_space_wolfs/interior/goreliev/goreliev_wall_2",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [406028.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/legion_6_space_wolfs/interior/goreliev/goreliev_add/goreliev_wall_add_1",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [406029.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/legion_6_space_wolfs/interior/goreliev/goreliev_add/goreliev_wall_add_2",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [406030.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/legion_6_space_wolfs/interior/goreliev/goreliev_add/goreliev_wall_add_3",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [406031.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/legion_6_space_wolfs/interior/goreliev/goreliev_add/goreliev_wall_add_4",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [406032.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/legion_6_space_wolfs/interior/moose_skull",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [406033.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/legion_6_space_wolfs/artefact/shkura/shkura",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [406034.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/legion_6_space_wolfs/artefact/bags/big_bag",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [406035.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/legion_6_space_wolfs/artefact/bags/small_bag",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [406036.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/legion_6_space_wolfs/artefact/skulls/skull_child",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [406037.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/legion_6_space_wolfs/artefact/skulls/skull_gumanoid",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [406038.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/legion_6_space_wolfs/artefact/bottles/bottle_of_shit",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [406039.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/legion_6_space_wolfs/artefact/shkura/shkura_reptile",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [406040.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/legion_6_space_wolfs/artefact/ice_cristal",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [406041.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/legion_6_space_wolfs/artefact/ingot",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [406042.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/legion_6_space_wolfs/artefact/grib",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [406043.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/legion_6_space_wolfs/artefact/shkura/hitin",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [406044.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/legion_6_space_wolfs/artefact/skulls/Telephon_head",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [406045.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/legion_6_space_wolfs/artefact/skulls/Wolf_skull",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [406046.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/legion_6_space_wolfs/artefact/skulls/Goat_skull",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [406047.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/legion_6_space_wolfs/artefact/skulls/ThunderWolf_skull",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [406048.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/legion_6_space_wolfs/artefact/skulls/IceWorm_skull",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [406049.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/legion_6_space_wolfs/artefact/wolf_bint",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [406050.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/legion_6_space_wolfs/artefact/stupka",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [406051.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/legion_6_space_wolfs/artefact/auraJeleska1",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [406052.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/legion_6_space_wolfs/artefact/Hellfrost",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [406053.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/legion_6_space_wolfs/artefact/skulls/bird_skull",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [406054.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/legion_6_space_wolfs/artefact/skulls/wolf_kid_skull",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [406055.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/legion_6_space_wolfs/artefact/skulls/Bear_skull",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [407001.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/legion_7_imperial_fists/emblema/imperial_fists_banner",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [407002.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/legion_7_imperial_fists/emblema/imperial_fists_banner_wall",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [409001.0]},
+        "model": {
+        "type": "minecraft:model",
+          "model": "otp:item/warhammer/item/legion_9_blood_angels/artefact/sanguinius_statue"
+        }
+      },
+      {
+        "when": {"floats": [409002.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/legion_9_blood_angels/emblema/blood_angels_banner",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [409003.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/legion_9_blood_angels/emblema/blood_angels_banner_wall",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [413001.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/legion_13_ultramarines/emblema/ultramarines_banner_wall",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [413002.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/legion_13_ultramarines/emblema/ultramarines_banner",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [416001.0]},
+        "model": {
+        "type": "minecraft:model",
+          "model": "otp:item/warhammer/item/legion_16_luna_wolfs/artefact/horus_statue"
+        }
+      },
+      {
+        "when": {"floats": [416002.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/legion_16_luna_wolfs/emblema/luna_wolfs_banner",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [416003.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/legion_16_luna_wolfs/emblema/luna_wolfs_banner_wall",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [417001.0]},
+        "model": {
+          "cases": [
+            {
+              "model": {
+                "model": "otp:item/warhammer/item/legion_17_word_bearers/interior/nards/nards_on",
+                "type": "minecraft:model"
+              },
+              "when": [
+                "firstperson_righthand",
+                "thirdperson_righthand"
+              ]
+            },
+            {
+              "model": {
+                "model": "otp:item/warhammer/item/legion_17_word_bearers/interior/nards/nards_off",
+                "type": "minecraft:model"
+              },
+              "when": [
+                "firstperson_lefthand",
+                "thirdperson_lefthand"
+              ]                
+            }
+          ],
+          "fallback": {
+              "model": "otp:item/warhammer/item/legion_17_word_bearers/interior/nards/nards_on",
+              "type": "minecraft:model"             
+          },
+          "property": "minecraft:display_context",
+          "type": "minecraft:select"
+        }
+      },
+      {
+        "when": {"floats": [417002.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/legion_17_word_bearers/interior/tea_kit",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [417003.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/legion_17_word_bearers/artefact/insignia",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [417004.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/legion_17_word_bearers/emblema/word_bearers_banner",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [417005.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/legion_17_word_bearers/emblema/word_bearers_banner_wall",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [417006.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/legion_17_word_bearers/interior/hookah",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [417007.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/legion_17_word_bearers/artefact/rosary",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [418001.0]},
+        "model": {
+        "type": "minecraft:model",
+          "model": "otp:item/warhammer/item/legion_18_salamanders/artefact/vulkan_statue"
+        }
+      },
+      {
+        "when": {"floats": [418002.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/legion_18_salamanders/emblema/salamanders_banner",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [418003.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/legion_18_salamanders/emblema/salamanders_banner_wall",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [421001.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/direction_mechanicus/emblema/wheel_omnissian",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [421002.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/direction_mechanicus/emblema/opus_machina/wheel_big",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [421003.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/direction_mechanicus/emblema/opus_machina/wheel_small",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [421004.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/direction_mechanicus/furniture/iron_bed",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [421005.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/direction_mechanicus/interior/manipulator",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [421006.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/direction_mechanicus/furniture/super_anvil",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [421007.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/direction_mechanicus/furniture/plasma_coil",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [421008.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/cogitator/cafedra/cafedra_mechan",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [421009.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/direction_mechanicus/interior/conveyor/conveyor",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [421010.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/direction_mechanicus/interior/conveyor/conveyor_corner",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [422001.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/direction_apothecarion/interior/apotech",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [422002.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/direction_apothecarion/furniture/couch",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [422003.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/direction_apothecarion/furniture/manipulator",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [422004.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/direction_apothecarion/interior/bandage",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [422005.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/direction_apothecarion/interior/device_ivl",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [422006.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/direction_apothecarion/furniture/growth_meter",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [422007.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/direction_apothecarion/furniture/infusion",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [422008.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/direction_apothecarion/furniture/installation/installation_1",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [422009.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/direction_apothecarion/furniture/installation/installation_2",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [422010.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/direction_apothecarion/furniture/installation/installation_3",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [422011.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/direction_apothecarion/interior/med_centr",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [422012.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/direction_apothecarion/emblema/apotech_symbol",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [422013.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/direction_apothecarion/interior/tube_stand/tube_stand_1",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [422014.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/direction_apothecarion/interior/tube_stand/tube_stand_2",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [422015.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/direction_apothecarion/interior/tube_stand/tube_stand_3",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [422016.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/direction_apothecarion/emblema/banner/apotech_banner_1",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [422017.0]},
+        "model": {
+
+          "model": "otp:item/warhammer/item/direction_apothecarion/emblema/banner/apotech_banner_2",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [422018.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/direction_apothecarion/interior/microscope",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [422019.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/direction_apothecarion/furniture/flask_substance",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [422020.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/direction_apothecarion/interior/bottle_group",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [422021.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/direction_apothecarion/interior/medical_kit",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [422022.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/direction_apothecarion/interior/shpric",
+        "type": "minecraft:model",
+        "tints": [
+          {
+            "type": "minecraft:dye",
+            "default": -6265536
+          }
+        ]
+        }
+      },
+      {
+        "when": {"floats": [422023.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/direction_apothecarion/interior/medicine_packet",
+        "type": "minecraft:model",
+        "tints": [
+          {
+            "type": "minecraft:dye",
+            "default": -6265536
+          }
+        ]
+        }
+      },
+      {
+        "when": {"floats": [423001.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/direction_militarum/emblema/army_flag",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [423002.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/direction_militarum/furniture/bags/bag",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [423003.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/direction_militarum/furniture/bags/bags_group",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [423004.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/direction_militarum/furniture/bared_wire",
+          "type": "minecraft:model"
+        }
+      },
+
+      {
+        "when": {"floats": [423005.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/direction_militarum/interior/box_of_weapon/box_black",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [423006.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/direction_militarum/interior/box_of_weapon/box_brown",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [423007.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/direction_militarum/interior/box_of_weapon/box_gray",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [423008.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/direction_militarum/interior/box_of_weapon/box_green",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [423009.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/other/medals/gold_medal/gold_medal_v1",
+        "type": "minecraft:model",
+        "tints": [
+          {
+            "type": "minecraft:dye",
+            "default": -6265536
+          }
+        ]
+        }
+      },
+      {
+        "when": {"floats": [423010.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/other/medals/gold_medal/gold_medal_v2",
+        "type": "minecraft:model",
+        "tints": [
+          {
+            "type": "minecraft:dye",
+            "default": -6265536
+          }
+        ]
+        }
+      },
+      {
+        "when": {"floats": [423011.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/other/medals/iron_medal/iron_medal_v1",
+        "type": "minecraft:model",
+        "tints": [
+          {
+            "type": "minecraft:dye",
+            "default": -6265536
+          }
+        ]
+        }
+      },
+      {
+        "when": {"floats": [423012.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/other/medals/iron_medal/iron_medal_v2",
+        "type": "minecraft:model",
+        "tints": [
+          {
+            "type": "minecraft:dye",
+            "default": -6265536
+          }
+        ]
+        }
+      },
+      {
+        "when": {"floats": [424001.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/other/capacitor/capacitor_small/capacitor_1",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [424002.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/other/capacitor/capacitor_small/capacitor_2",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [424003.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/other/capacitor/capacitor_medium",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [424004.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/other/chip/chip_medium/chip_v1",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [424005.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/other/chip/chip_medium/chip_v2",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [424006.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/other/chip/chip_small/chip_1/chip_v1",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [424007.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/other/chip/chip_small/chip_1/chip_v1_2",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [424008.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/other/chip/chip_small/chip_v2",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [424009.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/other/cladding/cladding_v1",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [424010.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/other/cladding/cladding_v2",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [424011.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/other/cladding/cladding_v3",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [424012.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/other/cladding/cladding_v4",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [424013.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/other/cladding/cladding_v5",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [424014.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/other/cladding/cladding_v6",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [424015.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/other/cladding/cladding_v7",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [424016.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/other/credits/credit_lvl1",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [424017.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/other/credits/credit_lvl2",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [424018.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/other/credits/credit_lvl3",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [424019.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/other/credits/credit_lvl4",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [424020.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/other/motor",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [424021.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/other/resistor",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [424022.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/other/plate/plate",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [424023.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/other/plate/plate_1/plate_1_blue",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [424024.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/other/plate/plate_1/plate_1_green",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [424025.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/other/plate/plate_1/plate_1_red",
+          "type": "minecraft:model"
+      }
+      },
+      {
+        "when": {"floats": [424026.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/other/plate/plate_1/plate_1_yellow",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [424027.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/other/plate/plate_2/plate_2_blue",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [424028.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/other/plate/plate_2/plate_2_green",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [424029.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/other/plate/plate_2/plate_2_red",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [424030.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/other/plate/plate_2/plate_2_yellow",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [424031.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/other/coil",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [424032.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/ast_armor/cybernetica/motor_eye",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [424033.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/ast_armor/cybernetica/iron_foot",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [424034.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/ast_armor/cybernetica/iron_arm",
+        "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [424035.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/ast_armor/cybernetica/IronMaw",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425001.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/interior/plate",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425002.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/interior/tableware",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425003.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/interior/lights/torches/torch",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425004.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/interior/emperor",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425005.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/interior/beer_cup_empty",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425006.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/interior/molbert",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425007.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/interior/new_year/garland",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425008.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/furniture/oil_barrel",
+          "type": "minecraft:model"
+        }
+      },
+     {
+        "when": {"floats": [425009.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/emblema/aquila/aquilla_floor",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425010.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/emblema/aquila/aquilla_wall",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425011.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/emblema/aquila/aquilla_big",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425012.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/emblema/banners/purple_banner/purple_banner",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425013.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/emblema/banners/purple_banner/purple_banner_wall",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425014.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/emblema/banners/imperial_banner/imperial_banner",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425015.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/interior/carpet/imperium_small_carpet",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425016.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/interior/carpet/big_carpet/imperium_big_carpet_1",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425017.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/interior/carpet/big_carpet/imperium_big_carpet_1_slab",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425018.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/interior/carpet/big_carpet/imperium_big_carpet_1_stairs",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425019.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/interior/carpet/big_carpet/imperium_big_carpet_5",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425020.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/interior/carpet/big_carpet/imperium_big_carpet_border",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425021.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/emblema/banners/imperial_banner/imperial_banner_wall",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425022.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/emblema/banners/warning_banner/warning_banner",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425023.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/emblema/banners/warning_banner/warning_banner_wall",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425024.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/emblema/banners/fire_banner/fire_banner",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425025.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/emblema/banners/fire_banner/fire_banner_wall",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425026.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/emblema/banners/word_banner/word_banner",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425027.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/emblema/banners/word_banner/word_banner_wall",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425028.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/furniture/barrel_with_wires/barrel_with_wires",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425029.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/furniture/barrel_with_wires/barrel_with_wires_floor",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425030.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/statue/ast_statue/ast_statue_1",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425031.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/statue/ast_statue/ast_statue_2",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425032.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/statue/ast_statue/ast_statue_3",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425033.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/statue/ast_statue/ast_statue_4",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425034.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/statue/ast_statue/ast_statue_5",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425035.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/statue/ast_statue/ast_statue_6",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425036.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/statue/ast_statue/ast_statue_7",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425037.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/statue/ast_statue/ast_statue_8",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425038.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/statue/ast_statue/ast_statue_9",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425039.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/statue/big_statue",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425040.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/interior/books/book_1",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425041.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/interior/books/book_2",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425042.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/interior/books/book_3",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425043.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/interior/books/book_4",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425044.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/interior/boxes/booze_box",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425045.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/interior/boxes/booze_folder",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425046.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/interior/candles/holders/holder_2",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425047.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/interior/candles/holders/holder_1",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425048.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/interior/candles/holders/holder_3",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425049.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/cogitator/cafedra/cafedra",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425050.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/cogitator/cafedra/cafedra_aquilla",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425051.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/cogitator/cafedra/cafedra_inkviz",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425052.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/cogitator/1x1_screen/cogitator_1x1_screen",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425053.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/cogitator/1x1_screen/cogitator_1x1_text_screen",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425054.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/cogitator/2x2_screen/cogitator_2x2_screen",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425055.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/cogitator/2x2_screen/cogitator_2x2_border",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425056.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/cogitator/2x2_screen/cogitator_2x2_text_screen",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425057.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/cogitator/3x3_screen/cogitator_3x3_screen",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425058.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/cogitator/3x3_screen/cogitator_3x3_text_screen",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425059.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/cogitator/modular/cogitator_button",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425060.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/interior/el_panel",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425061.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/cogitator/modular/cogitator_level",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425062.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/cogitator/modular/cogitator_level_invert",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425063.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/cogitator/modular/wall_cogitator",
+          "type": "minecraft:model"
+        }
+      },
+     {
+        "when": {"floats": [425064.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/cogitator/portable_cogitator",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425065.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/cogitator/small_cogitator/small_cogitator_1",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425066.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/cogitator/small_cogitator/small_cogitator_2",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425067.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/cogitator/table/table_cogitator",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425068.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/cogitator/table/metal_table_addon_1",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425069.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/cogitator/table/metal_table_addon_2",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425070.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/cogitator/table/metal_table_addon_3",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425071.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/cogitator/table/metal_table_addon_4",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425072.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/cogitator/table/metal_table_addon_5",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425073.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/cogitator/table/metal_table_addon_6",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425074.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/furniture/iron_boxes/iron_box_2",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425075.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/furniture/iron_boxes/iron_box_3",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425076.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/furniture/wood_boxes/small_box_brown",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425077.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/furniture/wood_boxes/small_box_green",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425078.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/pipes/crane",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425079.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/corpses/militarum/soldier_1",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425080.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/corpses/militarum/soldier_2",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425081.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/corpses/militarum/soldier_3",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425082.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/corpses/imperium/cadet_1",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425083.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/corpses/imperium/cadet_2",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425084.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/corpses/imperium/cadet_3",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425085.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/corpses/imperium/manufactorum_1",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425086.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/corpses/imperium/manufactorum_2",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425087.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/corpses/imperium/manufactorum_3",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425088.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/corpses/corpse_1",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425089.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/interior/purity_seal/purity_seal",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425090.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/interior/purity_seal/purity_seal_group",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425091.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/interior/furs/bear_fur/brown_fur/bear_brown_fur_block",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425092.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/interior/furs/bear_fur/brown_fur/bear_brown_fur_floor",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425093.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/interior/furs/bear_fur/white_fur/bear_white_fur_block",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425094.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/interior/furs/bear_fur/white_fur/bear_white_fur_floor",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425095.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/interior/furs/wolf_fur/gray/wolf_gray_fur_block",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425096.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/interior/furs/wolf_fur/white/wolf_white_fur_block",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425097.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/interior/furs/wolf_fur/gray/wolf_gray_fur_floor",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425098.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/interior/furs/wolf_fur/white/wolf_white_fur_floor",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425099.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/furniture/large_wood_boxes/large_box_of_weapon_brown",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425100.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/furniture/large_wood_boxes/large_box_of_weapon_green",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425101.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/furniture/tables/4x1_table",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425102.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/interior/lights/lamps/big_lamp",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425103.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/interior/candles/big/candle_1",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425104.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/interior/candles/big/wide_candle_1",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425105.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/interior/candles/big/so_big_candle_1",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425106.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/interior/candles/candle_skull",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425107.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/interior/lights/lantern",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425108.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/interior/lights/torches/torch_wall",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425109.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/interior/lights/lamps/lamp",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425110.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/interior/lights/signal_lamp/signal_lamp",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425111.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/interior/lights/signal_lamp/signal_lamp_off",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425112.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/furniture/servitor_rack",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425113.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/furniture/sink",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425114.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/skulls/servoskull",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425115.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/skulls/skull",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425116.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/skulls/skull_wreath",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425117.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/cogitator/research_station",
+          "type": "minecraft:model"
+        }
+      },
+{
+        "when": {"floats": [425118.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/furniture/toilet",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425119.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/interior/toilet_paper",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425120.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/interior/wastebasket",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425121.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/pipes/corner_2x1_tube",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425122.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/pipes/corner_3x1_tube",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425123.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/pipes/corner_3_tube",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425124.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/pipes/corner_4x1_tube",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425125.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/pipes/corner_4x2_tube",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425126.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/pipes/corner_4_tube",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425127.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/pipes/corner_tube_1",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425128.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/pipes/tube_1",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425129.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/pipes/tube_1x3",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425130.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/pipes/tube_1_out",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425131.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/pipes/tube_1_vrench",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425132.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/furniture/tables/2x5_table",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425133.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/furniture/tables/5x5_table",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425134.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/furniture/food_station",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425135.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/interior/cadilo",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425136.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/emblema/adeptus_amasecus",
+          "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425137.0]},
+        "model": {
+          "cases": [
+            {
+              "model": {
+                "model": "otp:item/warhammer/item/general/interior/tort_bag/tort_bag_on",
+                "type": "minecraft:model"
+              },
+              "when": [
+                "firstperson_righthand",
+                "thirdperson_righthand"
+              ]
+            },
+            {
+              "model": {
+                "model": "otp:item/warhammer/item/general/interior/tort_bag/tort_bag_off",
+                "type": "minecraft:model"
+              },
+              "when": [
+                "firstperson_lefthand",
+                "thirdperson_lefthand"
+              ]
+            }
+          ],
+          "fallback": {
+            "model": "otp:item/warhammer/item/general/interior/tort_bag/tort_bag_on",
+            "type": "minecraft:model"
+          },
+          "property": "minecraft:display_context",
+          "type": "minecraft:select"
+        }
+      },
+      {
+        "when": {"floats": [425138.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/ast_armor/mk_base/backpack",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [425139.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/ast_armor/mk_base/head",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [425140.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/ast_armor/mk_base/arm_armor",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [425141.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/ast_armor/mk_base/upperbody",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [425142.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/ast_armor/mk_2/head_mk_2",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [425143.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/ast_armor/mk_2/mk_2",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [425144.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/ast_armor/mk_3/head_mk_3",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [425145.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/ast_armor/mk_3/mk_3",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [425146.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/ast_armor/mk_4/head_mk_4",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [425147.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/ast_armor/mk_4/mk_4",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [425148.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/ast_armor/mk_5/head_mk_5",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [425149.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/ast_armor/mk_5/mk_5",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [425150.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/ast_armor/mk_6/head_mk_6",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [425151.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/ast_armor/mk_6/mk_6",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [425152.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/emblema/banners/leather_banner/banner",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [425153.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/emblema/banners/leather_banner/banner_wall",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [425154.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/blood/blood_1",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [425155.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/blood/blood_2",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [425156.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/blood/blood_3",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [425157.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/effects/drop",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [425158.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/effects/gradient",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [425159.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/effects/loading",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [425160.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/hologram/hologram_table/hologram_table_border",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [425161.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/hologram/hologram_table/hologram_table_center",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [425162.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/hologram/hologram_table/hologram_table_corner",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [425163.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/hologram/hologram_table/hologram_table",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [425164.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/furniture/curtains",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [425165.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/furniture/lustra/lustra_1",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [425166.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/furniture/lustra/lustra_2",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [425167.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/furniture/seats/base_seat_variant",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [425168.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/furniture/seats/chair/chair_1",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [425169.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/furniture/seats/chair/chair_2",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [425170.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/furniture/seats/chair/chair_3",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [425171.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/furniture/seats/chair/chair_4",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [425172.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/furniture/seats/check_seat_variant",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [425173.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/furniture/seats/bar_chair/bar_chair_1",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [425174.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/furniture/seats/bar_chair/bar_chair_2",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [425175.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/furniture/seats/tabouret/tabouret_3",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [425176.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/furniture/seats/tabouret/tabouret_2",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [425177.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/furniture/seats/tabouret/tabouret_1",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [425178.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/furniture/shelves/shelves_1/shelves_1_1/shelves_1_1u",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [425179.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/furniture/shelves/shelves_1/shelves_1_1/shelves_1_1l",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [425180.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/furniture/shelves/shelves_1/shelves_1_1/shelves_1_1_open",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [425181.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/furniture/shelves/shelves_1/shelves_1_1/shelves_1_1r",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [425182.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/furniture/shelves/shelves_1/shelves_1_1/shelves_1_1d",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [425183.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/furniture/shelves/shelves_1/shelves_1_2/shelves_1_2l",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [425184.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/furniture/shelves/shelves_1/shelves_1_2/shelves_1_2open",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [425185.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/furniture/shelves/shelves_1/shelves_1_2/shelves_1_2r",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [425186.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/furniture/shelves/shelves_2/shelves_2_1/shelves_2_1",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [425187.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/furniture/shelves/shelves_2/shelves_2_1/shelves_2_1_open",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [425188.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/furniture/shelves/shelves_2/shelves_2_2/shelves_2_2h",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [425189.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/furniture/shelves/shelves_2/shelves_2_2/shelves_2_2_open",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [425190.0]},
+        "model": {
+          "model": "otp:item/warhammer/item/general/furniture/shelves/shelves_2/shelves_2_2/shelves_2_2v",
+          "type": "minecraft:model",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "when": {"floats": [425191.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/hologram/city/hologram_city_1",
+        "type": "minecraft:model",
+        "tints": [
+          {
+            "type": "minecraft:dye",
+            "default": -6265536
+          }
+        ]
+        }
+      },
+      {
+        "when": {"floats": [425192.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/hologram/city/hologram_city_2",
+        "type": "minecraft:model",
+        "tints": [
+          {
+            "type": "minecraft:dye",
+            "default": -6265536
+          }
+        ]
+        }
+      },
+      {
+        "when": {"floats": [425193.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/hologram/planets/big_planet",
+        "type": "minecraft:model",
+        "tints": [
+          {
+            "type": "minecraft:dye",
+            "default": -6265536
+          }
+        ]
+        }
+      },
+      {
+        "when": {"floats": [425194.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/hologram/planets/small_planet",
+        "type": "minecraft:model",
+        "tints": [
+          {
+            "type": "minecraft:dye",
+            "default": -6265536
+          }
+        ]
+        }
+      },
+      {
+        "when": {"floats": [425195.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/hologram/astartes/astartes_commander",
+        "type": "minecraft:model",
+        "tints": [
+          {
+            "type": "minecraft:dye",
+            "default": -6265536
+          }
+        ]
+        }
+      },
+      {
+        "when": {"floats": [425196.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/hologram/astartes/astartes_squad",
+        "type": "minecraft:model",
+        "tints": [
+          {
+            "type": "minecraft:dye",
+            "default": -6265536
+          }
+        ]
+        }
+      },
+      {
+        "when": {"floats": [425197.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/hologram/city/dot",
+        "type": "minecraft:model",
+        "tints": [
+          {
+            "type": "minecraft:dye",
+            "default": -6265536
+          }
+        ]
+        }
+      },
+      {
+        "when": {"floats": [425198.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/hologram/city/generator",
+        "type": "minecraft:model",
+        "tints": [
+          {
+            "type": "minecraft:dye",
+            "default": -6265536
+          }
+        ]
+        }
+      },
+      {
+        "when": {"floats": [425199.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/hologram/city/mark",
+        "type": "minecraft:model",
+        "tints": [
+          {
+            "type": "minecraft:dye",
+            "default": -6265536
+          }
+        ]
+        }
+      },
+      {
+        "when": {"floats": [425200.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/hologram/city/tower",
+        "type": "minecraft:model",
+        "tints": [
+          {
+            "type": "minecraft:dye",
+            "default": -6265536
+          }
+        ]
+        }
+      },
+      {
+        "when": {"floats": [425201.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/hologram/planets/spaceship_1",
+        "type": "minecraft:model",
+        "tints": [
+          {
+            "type": "minecraft:dye",
+            "default": -6265536
+          }
+        ]
+        }
+      },
+      {
+        "when": {"floats": [425202.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/hologram/planets/spaceship_2",
+        "type": "minecraft:model",
+        "tints": [
+          {
+            "type": "minecraft:dye",
+            "default": -6265536
+          }
+        ]
+        }
+      },
+      {
+        "when": {"floats": [425203.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/hologram/city/gallogram_wall_1",
+        "type": "minecraft:model",
+        "tints": [
+          {
+            "type": "minecraft:dye",
+            "default": -6265536
+          }
+        ]
+        }
+      },
+      {
+        "when": {"floats": [425204.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/hologram/city/gallogram_wall_2",
+        "type": "minecraft:model",
+        "tints": [
+          {
+            "type": "minecraft:dye",
+            "default": -6265536
+          }
+        ]
+        }
+      },
+      {
+        "when": {"floats": [425205.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/hologram/city/gallogram_wall_3",
+        "type": "minecraft:model",
+        "tints": [
+          {
+            "type": "minecraft:dye",
+            "default": -6265536
+          }
+        ]
+        }
+      },
+      {
+        "when": {"floats": [425206.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/ast_armor/mk_base/lowerbody",
+        "type": "minecraft:model",
+        "tints": [
+          {
+            "type": "minecraft:dye",
+            "default": -6265536
+          }
+        ]
+        }
+      },
+      {
+        "when": {"floats": [425207.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/ast_armor/mk_base/right_armor",
+        "type": "minecraft:model",
+        "tints": [
+          {
+            "type": "minecraft:dye",
+            "default": -6265536
+          }
+        ]
+        }
+      },
+      {
+        "when": {"floats": [425208.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/ast_armor/mk_base/left_armor",
+        "type": "minecraft:model",
+        "tints": [
+          {
+            "type": "minecraft:dye",
+            "default": -6265536
+          }
+        ]
+        }
+      },
+      {
+        "when": {"floats": [425209.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/ast_armor/mk_base/right_leg",
+        "type": "minecraft:model",
+        "tints": [
+          {
+            "type": "minecraft:dye",
+            "default": -6265536
+          }
+        ]
+        }
+      },
+      {
+        "when": {"floats": [425210.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/ast_armor/mk_base/left_leg",
+        "type": "minecraft:model",
+        "tints": [
+          {
+            "type": "minecraft:dye",
+            "default": -6265536
+          }
+        ]
+        }
+      },
+      {
+        "when": {"floats": [425211.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/ast_armor/mk_base/right_knee",
+        "type": "minecraft:model",
+        "tints": [
+          {
+            "type": "minecraft:dye",
+            "default": -6265536
+          }
+        ]
+        }
+      },
+      {
+        "when": {"floats": [425212.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/ast_armor/mk_base/left_knee",
+        "type": "minecraft:model",
+        "tints": [
+          {
+            "type": "minecraft:dye",
+            "default": -6265536
+          }
+        ]
+        }
+      },
+      {
+        "when": {"floats": [425213.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/furniture/iron_boxes/iron_box_1",
+        "type": "minecraft:model"
+        }
+      },
+      {
+        "when": {"floats": [425214.0]},
+        "model": {
+        "model": "otp:item/warhammer/item/general/pipes/corner_3x2_tube",
+        "type": "minecraft:model"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/iron_ingot"
+    }
+  },
+  "oversized_in_gui": true
+}

@@ -1,0 +1,76 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:component",
+    "component": "minecraft:custom_model_data",
+    "cases": [
+      {
+        "when": {"floats": [1.0]},
+        "model": {
+          "cases": [
+            {
+              "model": {
+                "model": "otp:item/warhammer/weapon/crossbow/model_charge",
+                "type": "minecraft:model"
+              },
+              "when": "arrow"
+            },
+            {
+              "model": {
+                "model": "otp:item/warhammer/weapon/crossbow/model_charge",
+                "type": "minecraft:model"
+              },
+              "when": "rocket"
+            }
+          ],
+          "fallback": {
+            "on_false": {
+              "model": "otp:item/warhammer/weapon/crossbow/model",
+              "type": "minecraft:model"
+            },
+            "on_true": {
+              "entries": [
+                {
+                  "model": {
+                    "model": "otp:item/warhammer/weapon/crossbow/model_charge_1",
+                    "type": "minecraft:model"
+                  },
+                  "threshold": 0.58
+                },
+                {
+                  "model": {
+                    "model": "otp:item/warhammer/weapon/crossbow/model_charge_2",
+                    "type": "minecraft:model"
+                  },
+                  "threshold": 1.0
+                }
+              ],
+              "fallback": {
+                "model": "otp:item/warhammer/weapon/crossbow/model",
+                "type": "minecraft:model"
+              },
+              "property": "minecraft:crossbow/pull",
+              "type": "minecraft:range_dispatch"
+            },
+            "property": "minecraft:using_item",
+            "type": "minecraft:condition"
+          },
+          "property": "minecraft:charge_type",
+          "type": "minecraft:select"
+        }
+      },
+      {
+        "when": {"floats": [1.0]},
+        "model": {
+          "model": "otp:item/warhammer/weapon/model2",
+          "type": "minecraft:model"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/crossbow"
+    }
+  },
+  "oversized_in_gui": true
+}
