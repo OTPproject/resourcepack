@@ -1,4 +1,4 @@
-name: OTP Resource Pack — verify draft and build on owner release
+name: OTP Resource Pack — continuous sync and automatic version release
 
 on:
   push:
@@ -8,8 +8,9 @@ on:
 permissions:
   contents: write
 
+# Only one release at a time; ordinary edits are never force-pushed.
 concurrency:
-  group: otp-pack-draft-${{ github.ref }}
+  group: otp-pack-draft-release
   cancel-in-progress: false
 
 jobs:
@@ -17,11 +18,8 @@ jobs:
     if: "!contains(github.event.head_commit.message, '[skip ci]')"
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout draft sources
-        uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
-      - name: Validate source files without changing release version
+      - uses: actions/checkout@v4
+      - name: Validate source files without changing the version
         run: python3 .github/scripts/build_otp_pack.py --check
 
   release:
@@ -29,22 +27,63 @@ jobs:
     if: "startsWith(github.event.head_commit.message, 'release: build ')"
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout release intent
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - name: Fetch current published version
-        run: git fetch origin main
-      - name: Build deterministic ZIP for explicitly selected version
-        run: python3 .github/scripts/build_otp_pack.py --build
-      - name: Commit finished ZIP and synchronized manifest
+      - name: Auto-build and publish only after an explicit version.json increase
+        shell: bash
         run: |
+          set -euo pipefail
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- Over_The_Pages.zip version.json .otp-editor/build.json
-          if git diff --cached --quiet; then
-            echo 'No build changes to commit.'
-          else
-            git commit -m 'build: regenerate OTP pack ZIP and manifest [skip ci]'
-            git push origin HEAD:editor/draft
-          fi
+          subject="$(git log -1 --format=%s "$GITHUB_SHA")"
+          version="${subject#release: build }"
+          python3 - "$version" <<'PY'
+          import json, re, subprocess, sys
+          version = sys.argv[1]
+          if not re.fullmatch(r'\d+\.\d+\.\d+', version):
+              raise SystemExit('Release must contain an explicit X.Y.Z version')
+          manifest = json.loads(subprocess.check_output(['git', 'show', 'HEAD:version.json']))
+          if manifest.get('version') != version:
+              raise SystemExit('Trigger commit version.json differs from requested version')
+          PY
+          # Each retry starts from the actual current draft. Do not lose edits
+          # that other collaborators committed during ZIP generation.
+          for attempt in 1 2 3 4 5 6; do
+            git fetch --no-tags origin main editor/draft
+            git checkout -B automated-release origin/editor/draft
+            git reset --hard origin/editor/draft
+            git merge-base --is-ancestor origin/main HEAD || {
+              echo 'ERROR: main has diverged from editor/draft; refusing to overwrite history'
+              exit 1
+            }
+            if ! python3 - "$version" <<'PY'
+          import json, subprocess, sys
+          expected = tuple(map(int, sys.argv[1].split('.')))
+          current = json.loads(subprocess.check_output(['git','show','origin/main:version.json']))
+          draft = json.loads(open('version.json',encoding='utf-8').read())
+          latest = tuple(map(int,draft['version'].split('.')))
+          main = tuple(map(int,current['version'].split('.')))
+          if latest != expected:
+              raise SystemExit('Draft version changed since the requested release: refusing stale build')
+          if expected <= main:
+              raise SystemExit('Version is already published or no longer newer than main')
+          PY
+            then
+              echo 'Another version was published or draft version changed. No overwrite attempted.'
+              exit 1
+            fi
+            python3 .github/scripts/build_otp_pack.py --build
+            git add -- Over_The_Pages.zip version.json .otp-editor/build.json
+            git commit -m "build: regenerate OTP pack version $version [skip ci]"
+            if git push origin HEAD:editor/draft; then
+              # This is a safe fast-forward. There is deliberately no --force.
+              git push origin HEAD:main
+              echo "Published version $version to main automatically"
+              exit 0
+            fi
+            echo "Draft advanced during build: retry $attempt/6 with latest files"
+            sleep 2
+          done
+          echo 'Draft changed too frequently; safe release aborted without overwriting collaborators'
+          exit 1
