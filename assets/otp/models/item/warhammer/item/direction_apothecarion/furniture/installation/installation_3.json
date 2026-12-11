@@ -1,0 +1,139 @@
+{
+	"format_version": "1.9.0",
+	"credit": "Made with Blockbench",
+	"ambientocclusion": false,
+	"texture_size": [32, 32],
+	"textures": {
+		"0": "otp:item/warhammer/item/direction_apothecarion/furniture/installation/installation3",
+		"particle": "otp:item/warhammer/item/direction_apothecarion/furniture/installation/installation3"
+	},
+	"elements": [
+		{
+			"from": [1, 0, 6.5],
+			"to": [15, 12, 9.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [14, 0, 6.5]},
+			"faces": {
+				"east": {"uv": [0, 2, 1.5, 8], "texture": "#0"},
+				"west": {"uv": [1.5, 2, 0, 8], "texture": "#0"}
+			}
+		},
+		{
+			"from": [15, 12, 9.5],
+			"to": [1, 0, 6.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [16, 24, 12.5]},
+			"faces": {
+				"east": {"uv": [1.5, 8, 0, 2], "texture": "#0"},
+				"west": {"uv": [0, 8, 1.5, 2], "texture": "#0"}
+			}
+		},
+		{
+			"from": [1, 7, 8],
+			"to": [15, 11, 8],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 9, 6]},
+			"faces": {
+				"north": {"uv": [0, 0, 7, 2], "texture": "#0"},
+				"south": {"uv": [0, 0, 7, 2], "texture": "#0"}
+			}
+		},
+		{
+			"from": [5, 0, 4],
+			"to": [8, 6, 7],
+			"rotation": {"angle": 0, "axis": "y", "origin": [5, 0, 5]},
+			"faces": {
+				"north": {"uv": [1.5, 5, 3, 8], "texture": "#0"},
+				"east": {"uv": [4.5, 2, 6, 5], "texture": "#0"},
+				"south": {"uv": [1.5, 2, 3, 5], "texture": "#0"},
+				"west": {"uv": [3, 2, 4.5, 5], "texture": "#0"},
+				"up": {"uv": [4.5, 8, 3, 6.5], "texture": "#0"},
+				"down": {"uv": [4.5, 5, 3, 6.5], "texture": "#0"}
+			}
+		},
+		{
+			"from": [5, 0, 9],
+			"to": [8, 6, 12],
+			"rotation": {"angle": 0, "axis": "y", "origin": [5, 0, 10]},
+			"faces": {
+				"north": {"uv": [1.5, 5, 3, 8], "texture": "#0"},
+				"east": {"uv": [4.5, 2, 6, 5], "texture": "#0"},
+				"south": {"uv": [1.5, 2, 3, 5], "texture": "#0"},
+				"west": {"uv": [3, 2, 4.5, 5], "texture": "#0"},
+				"up": {"uv": [4.5, 8, 3, 6.5], "texture": "#0"},
+				"down": {"uv": [4.5, 5, 3, 6.5], "texture": "#0"}
+			}
+		},
+		{
+			"from": [6.5, 6, 5],
+			"to": [6.5, 13, 11],
+			"rotation": {"angle": 0, "axis": "y", "origin": [5.5, 6, 10]},
+			"faces": {
+				"east": {"uv": [7, 0, 10, 3.5], "texture": "#0"},
+				"west": {"uv": [7, 0, 10, 3.5], "texture": "#0"}
+			}
+		},
+		{
+			"from": [10, 0, 9],
+			"to": [13, 6, 12],
+			"rotation": {"angle": 0, "axis": "y", "origin": [10, 0, 10]},
+			"faces": {
+				"north": {"uv": [1.5, 5, 3, 8], "texture": "#0"},
+				"east": {"uv": [4.5, 2, 6, 5], "texture": "#0"},
+				"south": {"uv": [1.5, 2, 3, 5], "texture": "#0"},
+				"west": {"uv": [3, 2, 4.5, 5], "texture": "#0"},
+				"up": {"uv": [4.5, 8, 3, 6.5], "texture": "#0"},
+				"down": {"uv": [4.5, 5, 3, 6.5], "texture": "#0"}
+			}
+		},
+		{
+			"from": [11.5, 6, 5],
+			"to": [11.5, 13, 11],
+			"rotation": {"angle": 0, "axis": "y", "origin": [10.5, 6, 10]},
+			"faces": {
+				"east": {"uv": [7.5, 5, 4.5, 8.5], "texture": "#0"},
+				"west": {"uv": [4.5, 5, 7.5, 8.5], "texture": "#0"}
+			}
+		},
+		{
+			"from": [10, 0, 4],
+			"to": [13, 6, 7],
+			"rotation": {"angle": 0, "axis": "y", "origin": [10, 0, 5]},
+			"faces": {
+				"north": {"uv": [1.5, 5, 3, 8], "texture": "#0"},
+				"east": {"uv": [4.5, 2, 6, 5], "texture": "#0"},
+				"south": {"uv": [1.5, 2, 3, 5], "texture": "#0"},
+				"west": {"uv": [3, 2, 4.5, 5], "texture": "#0"},
+				"up": {"uv": [4.5, 8, 3, 6.5], "texture": "#0"},
+				"down": {"uv": [4.5, 5, 3, 6.5], "texture": "#0"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [75, 45, 0],
+			"translation": [0, 0.5, 0],
+			"scale": [0.375, 0.375, 0.375]
+		},
+		"firstperson_righthand": {
+			"rotation": [0, -45, 0],
+			"translation": [2, 3.25, 0],
+			"scale": [0.4, 0.4, 0.4]
+		},
+		"ground": {
+			"rotation": [0, -180, 0],
+			"translation": [0, 6.75, 0]
+		},
+		"gui": {
+			"rotation": [30, -135, 0],
+			"translation": [0, 2, 0],
+			"scale": [0.9, 0.9, 0.9]
+		},
+		"head": {
+			"translation": [0, 19.2, 0],
+			"scale": [1.6, 1.6, 1.6]
+		},
+		"fixed": {
+			"rotation": [90, 0, -180],
+			"translation": [0, 0, -14.125],
+			"scale": [2, 2, 2]
+		}
+	}
+}

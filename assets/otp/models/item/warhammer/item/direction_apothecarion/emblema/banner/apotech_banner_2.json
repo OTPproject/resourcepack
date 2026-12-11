@@ -1,0 +1,82 @@
+{
+	"format_version": "1.21.6",
+	"credit": "Made with Blockbench",
+	"texture_size": [64, 64],
+	"textures": {
+		"1": "otp:item/warhammer/item/direction_apothecarion/emblema/apotech_big_banner"
+	},
+	"elements": [
+		{
+			"from": [-4, -8, 10],
+			"to": [20, 32, 12],
+			"faces": {
+				"north": {"uv": [0, 0.5, 6, 10.5], "texture": "#1"},
+				"up": {"uv": [0, 0, 6, 0.5], "texture": "#1"}
+			}
+		},
+		{
+			"name": "cube_inv",
+			"from": [20, 32, 12],
+			"to": [-4, -8, 10],
+			"rotation": {"angle": 0, "axis": "y", "origin": [16, 16, 16]},
+			"faces": {
+				"south": {"uv": [0, 10.5, 6, 0.5], "texture": "#1"},
+				"down": {"uv": [6, 0, 0, 0.5], "texture": "#1"}
+			}
+		},
+		{
+			"from": [-4, 30, 10],
+			"to": [20, 32, 12],
+			"faces": {
+				"east": {"uv": [6, 1, 6.5, 1.5], "texture": "#1"},
+				"south": {"uv": [6, 0, 12, 0.5], "texture": "#1"},
+				"west": {"uv": [6.5, 1, 6, 1.5], "texture": "#1"},
+				"down": {"uv": [6, 0.5, 12, 1], "texture": "#1"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [75, 45, 0],
+			"translation": [-0.75, 2.5, 0],
+			"scale": [0.375, 0.375, 0.375]
+		},
+		"firstperson_righthand": {
+			"rotation": [-4, 0, -12.5],
+			"translation": [6, 0.75, -3.75],
+			"scale": [0.26, 0.26, 0.26]
+		},
+		"firstperson_lefthand": {
+			"rotation": [-12.5, 0, -12.5],
+			"translation": [7.75, 8.25, -4],
+			"scale": [0.75, 0.75, 0.75]
+		},
+		"ground": {
+			"rotation": [90, -20, 0],
+			"translation": [0, 1.25, 0],
+			"scale": [0.34, 0.34, 0.34]
+		},
+		"gui": {
+			"rotation": [30, 135, 0],
+			"translation": [0, -2, 0],
+			"scale": [0.34, 0.34, 0.34]
+		},
+		"head": {
+			"translation": [0, -40.5, -11.75],
+			"scale": [2, 2, 2]
+		},
+		"fixed": {
+			"translation": [0, -80, -14],
+			"scale": [4, 4, 4]
+		}
+	},
+	"groups": [
+		{
+			"name": "group",
+			"origin": [0, 0, 0],
+			"scope": 0,
+			"color": 0,
+			"children": [0, 1, 2]
+		}
+	]
+}
