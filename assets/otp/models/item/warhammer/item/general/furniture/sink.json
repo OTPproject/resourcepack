@@ -1,0 +1,88 @@
+{
+	"format_version": "1.9.0",
+	"credit": "Made with Blockbench",
+	"texture_size": [64, 64],
+	"textures": {
+		"0": "otp:item/warhammer/item/general/furniture/sink",
+		"particle": "otp:item/warhammer/item/general/furniture/sink"
+	},
+	"elements": [
+		{
+			"from": [-0.05, 9.95, -0.05],
+			"to": [16.05, 16.05, 16.05],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 16]},
+			"faces": {
+				"north": {"uv": [8, 3, 4, 4.5], "texture": "#0"},
+				"east": {"uv": [8, 1.5, 4, 3], "texture": "#0"},
+				"south": {"uv": [8, 0, 4, 1.5], "texture": "#0"},
+				"west": {"uv": [4, 1.5, 8, 3], "texture": "#0"},
+				"up": {"uv": [4, 0, 0, 4], "texture": "#0"},
+				"down": {"uv": [4, 8, 0, 4], "texture": "#0"}
+			}
+		},
+		{
+			"from": [0.05, 16.025, 0.05],
+			"to": [15.95, 16.025, 15.95],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 16]},
+			"faces": {
+				"up": {"uv": [12, 0, 8, 4], "texture": "#0"}
+			}
+		},
+		{
+			"from": [3.95, 3.95, 3.95],
+			"to": [12.05, 9.95, 16.05],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 16]},
+			"faces": {
+				"north": {"uv": [9, 4.5, 7, 6], "texture": "#0"},
+				"east": {"uv": [4, 4.5, 7, 6], "texture": "#0"},
+				"south": {"uv": [3, 5, 1, 6.5], "texture": "#0"},
+				"west": {"uv": [7, 4.5, 4, 6], "texture": "#0"},
+				"down": {"uv": [6, 9, 4, 6], "texture": "#0"}
+			}
+		},
+		{
+			"from": [13.95, 16.05, 13.95],
+			"to": [2.05, 12.05, 2.05],
+			"rotation": {"angle": 0, "axis": "y", "origin": [16, 16, 0]},
+			"faces": {
+				"north": {"uv": [6, 10, 3, 11], "texture": "#0"},
+				"east": {"uv": [6, 9, 3, 10], "texture": "#0"},
+				"south": {"uv": [6, 10, 3, 11], "texture": "#0"},
+				"west": {"uv": [3, 9, 6, 10], "texture": "#0"},
+				"up": {"uv": [0, 11, 3, 8], "texture": "#0"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [75, 45, 0],
+			"translation": [0, 2.5, 0],
+			"scale": [0.375, 0.375, 0.375]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [75, 45, 0],
+			"translation": [0, 2.5, 0],
+			"scale": [0.375, 0.375, 0.375]
+		},
+		"firstperson_righthand": {
+			"rotation": [0, 45, 0],
+			"scale": [0.4, 0.4, 0.4]
+		},
+		"firstperson_lefthand": {
+			"rotation": [0, -135, 0],
+			"scale": [0.4, 0.4, 0.4]
+		},
+		"ground": {
+			"translation": [0, 3, 0],
+			"scale": [0.25, 0.25, 0.25]
+		},
+		"gui": {
+			"rotation": [30, -135, 0],
+			"translation": [0, -2.5, 0],
+			"scale": [0.625, 0.625, 0.625]
+		},
+		"fixed": {
+			"scale": [0.5, 0.5, 0.5]
+		}
+	}
+}
