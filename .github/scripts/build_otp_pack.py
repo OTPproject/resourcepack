@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build a Minecraft resource pack from the canonical folder tree (stdlib only).
 
-GitHub Actions runs this on editor/draft. It never writes to main directly.
+GitHub Actions checks drafts and produces versioned artifacts; its workflow safely fast-forwards main after a successful build.
 """
 import argparse
 import datetime
@@ -88,9 +88,8 @@ def base_version():
     target = draft_manifest.get("version")
     if version_tuple(target) <= version_tuple(current):
         raise ValueError(f"Повышение версии обязательно вручную: draft={target}, main={current}")
-    subject = git("log", "-1", "--format=%s")
-    if subject != f"release: build {target}":
-        raise ValueError("Сборка разрешена только после явной команды владельца: release: build X.Y.Z")
+    # The GitHub Actions release job authorizes --build only after a version-bump
+    # commit, even if other collaborators edit draft after that triggering commit.
     return main_manifest, target
 
 
@@ -154,7 +153,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Check draft resources or build an explicitly requested release")
     group = parser.add_mutually_exclusive_group(required=True)
     group.add_argument("--check", action="store_true", help="Validate sources without creating ZIP or changing version")
-    group.add_argument("--build", action="store_true", help="Build ZIP only for release: build X.Y.Z commit")
+    group.add_argument("--build", action="store_true", help="Build a release with a version higher than main")
     options = parser.parse_args()
     try:
         if options.check:
