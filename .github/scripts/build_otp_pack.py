@@ -7,6 +7,7 @@ import argparse
 import datetime
 import hashlib
 import io
+import os
 import json
 import pathlib
 import re
@@ -78,7 +79,7 @@ def version_tuple(version):
     return tuple(map(int, version.split(".")))
 
 
-def base_version():
+def base_version(require_new=True):
     try:
         main_manifest = json.loads(git("show", "origin/main:version.json"))
     except (subprocess.CalledProcessError, json.JSONDecodeError) as error:
@@ -86,16 +87,18 @@ def base_version():
     draft_manifest = load_json(ROOT / "version.json")
     current = main_manifest.get("version")
     target = draft_manifest.get("version")
-    if version_tuple(target) <= version_tuple(current):
+    if require_new and version_tuple(target) <= version_tuple(current):
+        raise ValueError(f"Повышение версии обязательно вручную: draft={target}, main={current}")
+    if version_tuple(target) < version_tuple(current):
         raise ValueError(f"Повышение версии обязательно вручную: draft={target}, main={current}")
     # The GitHub Actions release job authorizes --build only after a version-bump
     # commit, even if other collaborators edit draft after that triggering commit.
     return main_manifest, target
 
 
-def build():
+def build(preview=False):
     files = validate_sources()
-    main_manifest, version = base_version()
+    main_manifest, version = base_version(require_new=not preview)
     draft_manifest = load_json(ROOT / "version.json") if (ROOT / "version.json").exists() else main_manifest
     if not isinstance(draft_manifest, dict):
         raise ValueError("version.json должен быть JSON-объектом")
@@ -133,6 +136,14 @@ def build():
     manifest["sha256"] = sha
     manifest_path = ROOT / "version.json"
     manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    if preview:
+        run = os.environ.get("GITHUB_RUN_NUMBER", "")
+        if not re.fullmatch(r"[1-9][0-9]{0,8}", run):
+            raise ValueError("Для DEV-сборки нужен монотонный GITHUB_RUN_NUMBER")
+        preview_manifest = {**manifest, "version": f"9999.0.{run}",
+            "release_version": version, "source_sha": git("rev-parse", "HEAD"),
+            "channel": "dev", "pack_url": "https://raw.githubusercontent.com/OTPproject/resourcepack/dev-preview/Over_The_Pages.zip"}
+        (ROOT / "dev-preview-version.json").write_text(json.dumps(preview_manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     build_info = {
         "source_sha": git("rev-parse", "HEAD"),
         "version": version,
@@ -154,13 +165,14 @@ if __name__ == "__main__":
     group = parser.add_mutually_exclusive_group(required=True)
     group.add_argument("--check", action="store_true", help="Validate sources without creating ZIP or changing version")
     group.add_argument("--build", action="store_true", help="Build a release with a version higher than main")
+    group.add_argument("--preview", action="store_true", help="Build a DEV candidate without publishing RELEASE")
     options = parser.parse_args()
     try:
         if options.check:
             files = validate_sources()
             print(f"Validated {len(files)} source files; ZIP and version.json untouched")
         else:
-            build()
+            build(preview=options.preview)
     except (ValueError, UnicodeError, OSError, json.JSONDecodeError, subprocess.CalledProcessError) as exc:
         print(f"ERROR: {exc}", file=sys.stderr)
         sys.exit(1)
