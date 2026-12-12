@@ -1,10 +1,10 @@
 {
-  "source_sha": "c2d1f8b7a5a58c798eab3ed2c13c77c09ff1dad9",
-  "version": "1.0.8",
-  "zip_sha256": "997f2fcd61d74a0c415471a78d07a13925dc86c8589ee4185b1f411cabea42e2",
-  "zip_blob_sha": "995172cb0d3aa5ec72bfcfb12b9cdafcd72566ce",
-  "manifest_blob_sha": "1d49ac6b7779473785c106e5ede4abe9f9741e39",
+  "source_sha": "8242357c97db2336baf4c0af72be37fcbeba7696",
+  "version": "1.0.9",
+  "zip_sha256": "905a2c58f53afdbb9c2776c0231f2c9558a978dc5d4969c17a9764a2c5051faa",
+  "zip_blob_sha": "2292d6b144b5f6b1473453194420ed37e50a65c4",
+  "manifest_blob_sha": "752a6a1fa4df726bbfcc0607279d2f2fcab70632",
   "file_count": 925,
-  "zip_size": 1245594,
-  "generated_at": "2026-12-11T19:01:40.430289+00:00"
+  "zip_size": 1245596,
+  "generated_at": "2026-12-12T00:55:40.206882+00:00"
 }
