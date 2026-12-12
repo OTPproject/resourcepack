@@ -1,5 +1,5 @@
 {
-  "version": "9999.0.18",
+  "version": "9999.0.20",
   "display_name": "§6OTP?",
   "description": "§8v2.0.1",
   "file_name": "Over_The_Pages",
@@ -7,6 +7,6 @@
   "sha256": "905a2c58f53afdbb9c2776c0231f2c9558a978dc5d4969c17a9764a2c5051faa",
   "changed_paths": [],
   "release_version": "1.0.9",
-  "source_sha": "7fc2d7c3ce34fa10b52630c8d6dfc14a8913370a",
+  "source_sha": "e732c2a403d62dda52e925dfe2e04be59c1d44e3",
   "channel": "dev"
 }
