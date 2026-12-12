@@ -39,6 +39,7 @@ jobs:
           python3 .github/scripts/build_otp_pack.py --preview
           cp Over_The_Pages.zip "${RUNNER_TEMP}/otp-preview.zip"
           cp dev-preview-version.json "${RUNNER_TEMP}/otp-preview.json"
+          git reset --hard HEAD
           python3 - <<'PY'
           import hashlib,json,os,pathlib
           p=pathlib.Path(os.environ['RUNNER_TEMP'])
@@ -59,9 +60,10 @@ jobs:
             git checkout --orphan dev-preview
           fi
           git rm -rf --ignore-unmatch . >/dev/null
+          git clean -fdx >/dev/null
           cp "${RUNNER_TEMP}/otp-preview.zip" Over_The_Pages.zip
           cp "${RUNNER_TEMP}/otp-preview.json" version.json
-          git add -A
+          git add -- Over_The_Pages.zip version.json
           git commit -m "build: DEV candidate ${GITHUB_RUN_NUMBER} [skip ci]"
           git push origin HEAD:dev-preview
 
