@@ -40,6 +40,7 @@ jobs:
           cp Over_The_Pages.zip "${RUNNER_TEMP}/otp-preview.zip"
           cp dev-preview-version.json "${RUNNER_TEMP}/otp-preview.json"
           git reset --hard HEAD
+          git clean -fdx >/dev/null
           python3 - <<'PY'
           import hashlib,json,os,pathlib
           p=pathlib.Path(os.environ['RUNNER_TEMP'])
