@@ -98,6 +98,7 @@ jobs:
           assert re.fullmatch(r'[0-9a-f]{40}',source)
           assert approval['source_sha']==source==candidate['source_sha'], 'Approved source no longer matches DEV candidate'
           assert approval['preview_sha256']==candidate['sha256'], 'Different ZIP from tested candidate'
+          assert approval['version']==candidate['release_version'], 'Approved version differs from candidate'
           stable=json.loads(show('origin/main','version.json'))
           requested=json.loads(show(source,'version.json'))
           assert requested['version']==candidate['release_version'], 'Version changed after testing'
