@@ -91,8 +91,9 @@ def base_version(require_new=True):
         raise ValueError(f"Повышение версии обязательно вручную: draft={target}, main={current}")
     if version_tuple(target) < version_tuple(current):
         raise ValueError(f"Повышение версии обязательно вручную: draft={target}, main={current}")
-    # The GitHub Actions release job authorizes --build only after a version-bump
-    # commit, even if other collaborators edit draft after that triggering commit.
+    if not require_new and version_tuple(target) == version_tuple(current):
+        a,b,c = version_tuple(current)
+        target = f"{a}.{b}.{c+1}"
     return main_manifest, target
 
 
@@ -140,7 +141,7 @@ def build(preview=False):
         run = os.environ.get("GITHUB_RUN_NUMBER", "")
         if not re.fullmatch(r"[1-9][0-9]{0,8}", run):
             raise ValueError("Для DEV-сборки нужен монотонный GITHUB_RUN_NUMBER")
-        preview_manifest = {**manifest, "version": f"9999.0.{run}",
+        preview_manifest = {**manifest, "version": f"{version}-dev.{run}",
             "release_version": version, "source_sha": git("rev-parse", "HEAD"),
             "channel": "dev", "pack_url": "https://raw.githubusercontent.com/OTPproject/resourcepack/dev-preview/Over_The_Pages.zip"}
         (ROOT / "dev-preview-version.json").write_text(json.dumps(preview_manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

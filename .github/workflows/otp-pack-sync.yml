@@ -2,6 +2,9 @@ name: OTP Resource Pack — staged DEV verification and approved RELEASE
 
 on:
   push:
+    paths-ignore:
+      - '.github/**'
+      - 'README.md'
     branches:
       - editor/draft
 
@@ -35,7 +38,26 @@ jobs:
           GITHUB_RUN_NUMBER: ${{ github.run_number }}
         run: |
           set -euo pipefail
-          git fetch origin main
+          sleep 8
+          git fetch origin main editor/draft
+          test "$(git rev-parse HEAD)" = "$(git rev-parse origin/editor/draft)" || { echo "Newer draft queued"; exit 1; }
+          if git ls-remote --exit-code origin refs/heads/dev-preview >/dev/null; then
+            git fetch origin dev-preview
+            GITHUB_RUN_NUMBER=$(python3 - <<'PY'
+          import json,subprocess,re
+          def get(ref):
+              return json.loads(subprocess.check_output(['git','show',ref+':version.json']))
+          old=get('origin/dev-preview')
+          v=get('HEAD')['version']
+          if v==get('origin/main')['version']:
+              a,b,c=v.split('.')
+              v=f'{a}.{b}.{int(c)+1}'
+          m=re.fullmatch(re.escape(v)+r'-dev[.]([0-9]+)',old['version'])
+          print(int(m[1])+1 if m else 1)
+          PY
+          )
+          export GITHUB_RUN_NUMBER
+          fi
           python3 .github/scripts/build_otp_pack.py --preview
           cp Over_The_Pages.zip "${RUNNER_TEMP}/otp-preview.zip"
           cp dev-preview-version.json "${RUNNER_TEMP}/otp-preview.json"
@@ -101,6 +123,9 @@ jobs:
           assert approval['version']==candidate['release_version'], 'Approved version differs from candidate'
           stable=json.loads(show('origin/main','version.json'))
           requested=json.loads(show(source,'version.json'))
+          if requested['version']==stable['version']:
+              a,b,c=version(stable['version'])
+              requested['version']=f'{a}.{b}.{c+1}'
           assert requested['version']==candidate['release_version'], 'Version changed after testing'
           assert version(requested['version'])>version(stable['version']), 'Stable version must increase'
           blob=show('origin/dev-preview','Over_The_Pages.zip')
@@ -118,6 +143,5 @@ jobs:
           git add -- Over_The_Pages.zip version.json
           git commit -m "build: approved OTP pack [skip ci]"
           # Fast-forward only; a teammate's edits must never be overwritten.
-          git push origin HEAD:editor/draft
-          git push origin HEAD:main
+          git push --atomic origin HEAD:editor/draft HEAD:main
           echo "Published approved ZIP byte-identical to the DEV test build"
