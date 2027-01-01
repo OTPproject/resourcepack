@@ -1,12 +1,12 @@
 {
-  "version": "1.0.11-dev.1",
+  "version": "1.0.11-dev.2",
   "display_name": "§6OTP",
   "description": "§8v2.0.2",
   "file_name": "Over_The_Pages",
   "pack_url": "https://raw.githubusercontent.com/OTPproject/resourcepack/dev-preview/Over_The_Pages.zip",
-  "sha256": "547feaa8d9e7698d77b0f0328a3f3eafdf7bc3afd7cf8520f70db8f52d33e358",
+  "sha256": "1b4598607baebcd607a064fb309ec3e3086d876039d337ac2f4676a2ed31d41a",
   "changed_paths": [],
   "release_version": "1.0.11",
-  "source_sha": "dddd99b414e86f24aa6ff435f3e83f8e7caa9982",
+  "source_sha": "0847708570682001b808839100bf299db1a971fd",
   "channel": "dev"
 }
